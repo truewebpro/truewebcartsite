@@ -4,7 +4,7 @@ import Link from "next/link";
 import PageShell from "../../PageShell";
 import { GlassPage, Sec } from "../../site/glass";
 import { reviewLink } from "@/lib/partners";
-import { colour, initials } from "../../partners/hire-data";
+import PartnerAvatar from "../../partners/PartnerAvatar";
 import ReviewForm from "../ReviewForm";
 
 export const dynamic = "force-dynamic";
@@ -28,7 +28,7 @@ export default async function ReviewPage({ params }: { params: Promise<{ token: 
               ) : (
                 <>
                   <div className="gx-dirhead !pr-0 mb-6">
-                    <span className="gx-dirav" style={{ background: `linear-gradient(140deg, ${colour(r.partner.company)}, #9FB2D6)` }} aria-hidden>{initials(r.partner.company)}</span>
+                    <PartnerAvatar company={r.partner.company} logo={r.partner.logo} />
                     <span>
                       <b>{r.partner.company}</b>
                       <small>{r.project ? `Worked on ${r.project}` : "TWCarts partner"}</small>
