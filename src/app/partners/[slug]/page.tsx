@@ -79,7 +79,7 @@ export default async function PartnerPage({ params }: Props) {
                   <h2>Reviews</h2>
                   <div className="gx-revsum">
                     <b>{p.rating.average.toFixed(1)}</b>
-                    <span><Stars rating={p.rating.average} /><small>From {p.rating.count} reviews · {p.rating.recommend}% would recommend</small></span>
+                    <span><Stars rating={p.rating.average} bare /><small>From {p.rating.count} reviews · {p.rating.recommend}% would recommend</small></span>
                   </div>
                   {p.reviews.map((r, i) => (
                     <div key={i} className="gx-rev">
