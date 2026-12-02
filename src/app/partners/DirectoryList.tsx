@@ -5,6 +5,7 @@ import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import type { DirPartner } from "@/lib/partners";
 import { SERVICES, TYPE, colour, initials, pounds, replies } from "./hire-data";
+import Stars from "./Stars";
 
 const BUDGET = [["", "Any budget"], ["50000", "Up to £500"], ["150000", "Up to £1,500"], ["500000", "Up to £5,000"]];
 
@@ -13,12 +14,14 @@ export default function DirectoryList({ partners }: { partners: DirPartner[] }) 
   const [svc, setSvc] = useState("");
   const [ctry, setCtry] = useState("");
   const [max, setMax] = useState("");
+  const [sort, setSort] = useState("");
   const countries = useMemo(() => [...new Set(partners.map((p) => p.country))].sort(), [partners]);
   const list = partners.filter((p) => {
     const text = `${p.company} ${p.services.join(" ")} ${p.city ?? ""}`.toLowerCase();
     return (!q || text.includes(q.trim().toLowerCase())) && (!svc || p.services.includes(svc)) && (!ctry || p.country === ctry)
       && (!max || (p.from !== null && p.from <= Number(max)));
   });
+  if (sort === "rated") list.sort((a, b) => (b.rating?.average ?? 0) - (a.rating?.average ?? 0) || (b.rating?.count ?? 0) - (a.rating?.count ?? 0));
 
   return (
     <>
@@ -38,6 +41,10 @@ export default function DirectoryList({ partners }: { partners: DirPartner[] }) 
         <select className="gx-dirsel gx-lg" value={max} onChange={(e) => setMax(e.target.value)} aria-label="Budget">
           {BUDGET.map(([v, t]) => <option key={v} value={v}>{t}</option>)}
         </select>
+        <select className="gx-dirsel gx-lg" value={sort} onChange={(e) => setSort(e.target.value)} aria-label="Sort">
+          <option value="">Recommended</option>
+          <option value="rated">Best rated</option>
+        </select>
       </div>
       <p className="gx-dircount" aria-live="polite">{list.length} {list.length === 1 ? "partner" : "partners"}</p>
       <div className="gx-dircards">
@@ -51,6 +58,7 @@ export default function DirectoryList({ partners }: { partners: DirPartner[] }) 
                 <small>{TYPE[p.type] ?? "Partner"} · {[p.city, p.country].filter(Boolean).join(", ")}</small>
               </span>
             </div>
+            {p.rating && <Stars rating={p.rating.average} count={p.rating.count} />}
             <div className="gx-dirchips">{p.services.slice(0, 4).map((s) => <span key={s}>{s}</span>)}</div>
             <dl className="gx-dirfacts">
               <div><dt>Live stores</dt><dd>{p.live}</dd></div>
