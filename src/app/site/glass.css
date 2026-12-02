@@ -672,3 +672,25 @@ table.gx-apps tr.gx-cat th{padding:16px 18px 8px;text-align:left;font-size:12.5p
 [data-theme="dark"] .gx-choice span{background:rgba(255,255,255,.07)}
 [data-theme="dark"] .gx-choice input:checked+span{background:#fff;color:#081F45;border-color:#fff}
 @media(max-width:600px){.gx-dirsel{max-width:none}.gx-dirhead{padding-right:0;padding-top:18px}}
+
+/* ---- Partner reviews (Partner Program step 5) ---- */
+.gx-dirrate{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--gx-text)}
+.gx-dirrate small{color:var(--gx-muted);font-size:13px}
+.gx-starrow{color:#E7A21B;letter-spacing:1px;font-size:16px;line-height:1}
+.gx-starrow span{color:#D3DAE6}
+.gx-revsum{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.gx-revsum>b{font-size:38px;line-height:1;font-weight:800;color:var(--gx-text)}
+.gx-revsum small{display:block;font-size:13px;color:var(--gx-muted)}
+.gx-rev{padding:14px 0;border-top:1px solid var(--gx-line)}
+.gx-revh{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14px;color:var(--gx-text)}
+.gx-revh small{color:var(--gx-muted)}
+.gx-rev p{margin:6px 0 0;font-size:14.5px}
+.gx-revreply{margin:10px 0 0 14px;padding:10px 14px;border-left:3px solid #081F45;background:var(--gx-soft);border-radius:0 12px 12px 0;font-size:14px;color:var(--gx-body)}
+.gx-rstars{border:0;padding:0;margin:0;min-width:0}
+.gx-rstars legend{padding:0}
+.gx-rstars div{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.gx-rstars label{cursor:pointer;font-size:40px;line-height:1;color:#D3DAE6;position:relative}
+.gx-rstars label.on{color:#E7A21B}
+.gx-rstars input{position:absolute;opacity:0;width:1px;height:1px}
+.gx-rstars input:focus-visible+span{outline:2px solid #2A6DF4;outline-offset:2px;border-radius:6px}
+.gx-rstars b{margin-left:10px;font-size:15px;color:var(--gx-text)}

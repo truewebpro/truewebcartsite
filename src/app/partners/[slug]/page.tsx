@@ -7,6 +7,7 @@ import PageShell from "../../PageShell";
 import { GlassPage, Sec } from "../../site/glass";
 import { partnerProfile } from "@/lib/partners";
 import HireForm from "../HireForm";
+import Stars from "../Stars";
 import { TYPE, colour, initials, pounds, replies } from "../hire-data";
 
 export const revalidate = 300;
@@ -31,6 +32,10 @@ export default async function PartnerPage({ params }: Props) {
   const schema = {
     "@context": "https://schema.org", "@type": "ProfessionalService", name: p.company, url: p.website ?? undefined,
     address: { "@type": "PostalAddress", addressLocality: p.city ?? undefined, addressCountry: p.country }, knowsAbout: p.services,
+    ...(p.rating ? {
+      aggregateRating: { "@type": "AggregateRating", ratingValue: p.rating.average, reviewCount: p.rating.count, bestRating: 5, worstRating: 1 },
+      review: p.reviews.slice(0, 5).map((r) => ({ "@type": "Review", author: { "@type": "Person", name: r.by }, reviewRating: { "@type": "Rating", ratingValue: r.rating, bestRating: 5 }, reviewBody: r.body ?? undefined, datePublished: r.date ?? undefined })),
+    } : {}),
   };
 
   return (
@@ -47,6 +52,7 @@ export default async function PartnerPage({ params }: Props) {
                   {p.tier !== "registered" && <span className={`gx-dirlv gx-static ${p.tier === "gold" ? "gx-g" : ""}`}>{p.tier === "gold" ? "Gold partner" : "Silver partner"}</span>}
                   <h1 className="gx-proftitle">{p.company}</h1>
                   <p>{TYPE[p.type] ?? "Partner"} · {where}{p.languages ? ` · ${p.languages}` : ""}</p>
+                  {p.rating && <Stars rating={p.rating.average} count={p.rating.count} />}
                 </div>
               </div>
               <div className="gx-panel gx-lg gx-profblock">
@@ -66,6 +72,22 @@ export default async function PartnerPage({ params }: Props) {
                       </div>
                     ))}
                   </div>
+                </div>
+              )}
+              {p.rating && p.reviews.length > 0 && (
+                <div className="gx-panel gx-lg gx-profblock">
+                  <h2>Reviews</h2>
+                  <div className="gx-revsum">
+                    <b>{p.rating.average.toFixed(1)}</b>
+                    <span><Stars rating={p.rating.average} /><small>From {p.rating.count} reviews · {p.rating.recommend}% would recommend</small></span>
+                  </div>
+                  {p.reviews.map((r, i) => (
+                    <div key={i} className="gx-rev">
+                      <div className="gx-revh"><span className="gx-starrow" aria-label={`${r.rating} out of 5`}>{"★".repeat(r.rating)}<span>{"★".repeat(5 - r.rating)}</span></span><b>{r.by}</b>{r.date && <small>{new Date(`${r.date}T12:00:00`).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" })}</small>}</div>
+                      {r.body && <p>{r.body}</p>}
+                      {r.reply && <div className="gx-revreply"><b>{p.company} replied:</b> {r.reply}</div>}
+                    </div>
+                  ))}
                 </div>
               )}
             </div>

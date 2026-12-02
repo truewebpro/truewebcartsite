@@ -13,6 +13,24 @@ export interface DirPartner {
   from: number | null; // pence
   tier: "registered" | "silver" | "gold";
   replies_hours: number | null;
+  rating: { average: number; count: number; recommend: number; bars: Record<string, number> } | null;
+}
+
+export interface DirReview {
+  rating: number;
+  body: string | null;
+  by: string;
+  date: string | null;
+  recommend: boolean | null;
+  reply: string | null;
+}
+
+export interface ReviewLink {
+  partner: { company: string; slug: string | null };
+  project: string | null;
+  name: string | null;
+  review: { rating: number; body: string | null; recommend: boolean | null } | null;
+  removed: boolean;
 }
 
 export interface DirProfile extends DirPartner {
@@ -20,6 +38,7 @@ export interface DirProfile extends DirPartner {
   website: string | null;
   since: string | null;
   work: { name: string; url: string | null }[];
+  reviews: DirReview[];
 }
 
 const head = () => ({ Accept: "application/json", "X-Partners-Secret": process.env.PARTNERS_APPLY_SECRET ?? "" });
@@ -41,6 +60,18 @@ export async function partnerProfile(slug: string): Promise<DirProfile | null> {
     const res = await fetch(`${PLATFORM_URL}/public-api/partners/directory/${slug}`, { headers: head(), next: { revalidate: 300 } });
     if (!res.ok) return null;
     return ((await res.json()) as { data: DirProfile }).data ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** truewebcart.com/review/{token}: never cached (a personal link). */
+export async function reviewLink(token: string): Promise<ReviewLink | null> {
+  if (!/^[A-Za-z0-9]{48}$/.test(token)) return null;
+  try {
+    const res = await fetch(`${PLATFORM_URL}/public-api/partners/reviews/${token}`, { headers: head(), cache: "no-store" });
+    if (!res.ok) return null;
+    return ((await res.json()) as { data: ReviewLink }).data ?? null;
   } catch {
     return null;
   }
