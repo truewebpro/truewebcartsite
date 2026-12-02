@@ -694,3 +694,7 @@ table.gx-apps tr.gx-cat th{padding:16px 18px 8px;text-align:left;font-size:12.5p
 .gx-rstars input{position:absolute;opacity:0;width:1px;height:1px}
 .gx-rstars input:focus-visible+span{outline:2px solid #2A6DF4;outline-offset:2px;border-radius:6px}
 .gx-rstars b{margin-left:10px;font-size:15px;color:var(--gx-text)}
+
+/* ---- Partner logos ---- */
+.gx-dirav.gx-img{background:#fff;border:1px solid var(--gx-line);overflow:hidden}
+.gx-dirav.gx-img img{width:100%;height:100%;object-fit:cover;display:block}

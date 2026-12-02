@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Search } from "lucide-react";
 import type { DirPartner } from "@/lib/partners";
-import { SERVICES, TYPE, colour, initials, pounds, replies } from "./hire-data";
+import { SERVICES, TYPE, pounds, replies } from "./hire-data";
 import Stars from "./Stars";
+import PartnerAvatar from "./PartnerAvatar";
 
 const BUDGET = [["", "Any budget"], ["50000", "Up to £500"], ["150000", "Up to £1,500"], ["500000", "Up to £5,000"]];
 
@@ -52,7 +53,7 @@ export default function DirectoryList({ partners }: { partners: DirPartner[] }) 
           <article key={p.slug} className={`gx-dircard gx-lg ${p.tier === "gold" ? "gx-gold" : ""}`}>
             {p.tier !== "registered" && <span className={`gx-dirlv ${p.tier === "gold" ? "gx-g" : ""}`}>{p.tier === "gold" ? "Gold partner" : "Silver partner"}</span>}
             <div className="gx-dirhead">
-              <span className="gx-dirav" style={{ background: `linear-gradient(140deg, ${colour(p.company)}, #9FB2D6)` }} aria-hidden>{initials(p.company)}</span>
+              <PartnerAvatar company={p.company} logo={p.logo} />
               <span>
                 <b>{p.company}</b>
                 <small>{TYPE[p.type] ?? "Partner"} · {[p.city, p.country].filter(Boolean).join(", ")}</small>

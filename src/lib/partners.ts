@@ -14,6 +14,7 @@ export interface DirPartner {
   tier: "registered" | "silver" | "gold";
   replies_hours: number | null;
   rating: { average: number; count: number; recommend: number; bars: Record<string, number> } | null;
+  logo: string | null;
 }
 
 export interface DirReview {
@@ -26,7 +27,7 @@ export interface DirReview {
 }
 
 export interface ReviewLink {
-  partner: { company: string; slug: string | null };
+  partner: { company: string; slug: string | null; logo?: string | null };
   project: string | null;
   name: string | null;
   review: { rating: number; body: string | null; recommend: boolean | null } | null;

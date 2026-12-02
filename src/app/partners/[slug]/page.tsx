@@ -8,7 +8,8 @@ import { GlassPage, Sec } from "../../site/glass";
 import { partnerProfile } from "@/lib/partners";
 import HireForm from "../HireForm";
 import Stars from "../Stars";
-import { TYPE, colour, initials, pounds, replies } from "../hire-data";
+import PartnerAvatar from "../PartnerAvatar";
+import { TYPE, colour, pounds, replies } from "../hire-data";
 
 export const revalidate = 300;
 
@@ -47,7 +48,7 @@ export default async function PartnerPage({ params }: Props) {
           <div className="gx-prof">
             <div>
               <div className="gx-panel gx-lg gx-proftop">
-                <span className="gx-dirav gx-big" style={{ background: `linear-gradient(140deg, ${colour(p.company)}, #9FB2D6)` }} aria-hidden>{initials(p.company)}</span>
+                <PartnerAvatar company={p.company} logo={p.logo} big />
                 <div>
                   {p.tier !== "registered" && <span className={`gx-dirlv gx-static ${p.tier === "gold" ? "gx-g" : ""}`}>{p.tier === "gold" ? "Gold partner" : "Silver partner"}</span>}
                   <h1 className="gx-proftitle">{p.company}</h1>
