@@ -10,7 +10,7 @@ import { COMPANY } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "About TWCarts",
-  description: "TWCarts is made by TrueWeb Pro Ltd, a UK company. We build the tools small businesses use to sell online, wherever they are.",
+  description: "TWCarts is made by TrueWeb Pro Limited, a UK company. We build the tools small businesses use to sell online, wherever they are.",
   alternates: { canonical: "/about" },
 };
 

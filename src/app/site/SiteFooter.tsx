@@ -2,6 +2,7 @@
 import Link from "next/link";
 import { FOOTER_COLUMNS, SIGNUP_URL } from "./links";
 import { SocialIcons } from "./icons";
+import { COMPANY } from "@/lib/legal";
 import SectionBg from "../home/SectionBg";
 
 /** Call to action strip, moving colour line, tips sign-up and link columns. No logo, no app badges. */
@@ -79,7 +80,11 @@ export default function SiteFooter() {
         </div>
 
         <div className="mt-12 xl:mx-[50px] py-6 pb-[calc(24px+env(safe-area-inset-bottom))] border-t border-[var(--h-line)] flex flex-col sm:flex-row gap-3 sm:justify-between text-[14px] text-[var(--h-soft)]">
-          <span>© {new Date().getFullYear()} TrueWeb Pro Ltd. All rights reserved.</span>
+          <span>
+            © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
+            <br />
+            Registered in {COMPANY.where}, company number {COMPANY.number}. Registered office: {COMPANY.office}.
+          </span>
           <span className="flex gap-5">
             <Link href="/terms" className="hover:text-[var(--h-text)]">Terms</Link>
             <Link href="/privacy" className="hover:text-[var(--h-text)]">Privacy</Link>
