@@ -139,7 +139,7 @@ export const NAV: NavEntry[] = [
 /** Kept for any inner page that still lists plain links. */
 export const NAV_LINKS = NAV.map((n) => ({ label: n.label, href: n.href }));
 
-/** Footer columns, as in the approved footer mockup. /blog, /about, /terms, /privacy and /cookies are still to be made. */
+/** Footer columns, as in the approved footer mockup. */
 export const FOOTER_COLUMNS: { title: string; links: { label: string; href: string }[] }[] = [
   {
     title: "Ecommerce Website",
