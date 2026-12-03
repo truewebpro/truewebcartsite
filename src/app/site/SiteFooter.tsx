@@ -83,7 +83,7 @@ export default function SiteFooter() {
           <span>
             © {new Date().getFullYear()} {COMPANY.name}. All rights reserved.
             <br />
-            Registered in {COMPANY.where}, company number {COMPANY.number}. Registered office: {COMPANY.office}.
+            Registered in {COMPANY.where}, company number {COMPANY.number}.
           </span>
           <span className="flex gap-5">
             <Link href="/terms" className="hover:text-[var(--h-text)]">Terms</Link>
