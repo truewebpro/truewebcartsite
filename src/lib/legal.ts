@@ -1,7 +1,7 @@
 // src/lib/legal.ts
 // Words for the legal pages (Terms, Privacy, Cookies, Data processing, Acceptable use).
 // First drafts agreed 03/12/2026; to be checked by a UK solicitor. Company number, registered office,
-// emails and the ICO number are added when the owner gives them (COMPANY below).
+// emails and the ICO number: COMPANY below (company details given 03/12/2026; ICO number to come).
 
 export type LegalBlock = { p: string } | { ul: string[] } | { ol: string[] } | { table: { head: string[]; rows: string[][] } };
 export interface LegalDoc {
@@ -15,10 +15,10 @@ export interface LegalDoc {
 
 /** Filled in as the owner gives them; empty parts are left out of the pages. */
 export const COMPANY = {
-  name: "TrueWeb Pro Ltd",
+  name: "TrueWeb Pro Limited",
   where: "England and Wales",
-  number: "",
-  office: "",
+  number: "15007417",
+  office: "6 Park Lane, Whitefield, United Kingdom, M45 7PB",
   ico: "",
 };
 
@@ -238,7 +238,7 @@ export const DATA_PROCESSING: LegalDoc = {
   lead: "How we handle your customers' personal data for you, as your processor under UK GDPR.",
   updated: UPDATED,
   intro: [
-    { p: "These terms form part of the [Terms of service](/terms). They apply when your shop collects personal data about your customers and TWCarts stores or uses it for you. You (the shop owner) are the controller. TrueWeb Pro Ltd is your processor." },
+    { p: `These terms form part of the [Terms of service](/terms). They apply when your shop collects personal data about your customers and TWCarts stores or uses it for you. You (the shop owner) are the controller. ${COMPANY.name} is your processor.` },
   ],
   sections: [
     { h: "1. What we process", blocks: [{ table: { head: ["", "Details"], rows: [
