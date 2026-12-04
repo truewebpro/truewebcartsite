@@ -13,7 +13,7 @@ export const FAQ_GROUPS: FaqGroup[] = [
     id: "getting-started",
     title: "Getting started",
     items: [
-      { q: "How does the 3 day free trial work?", a: "Sign up with your email, build your online shop and add your products. After 3 days, pick a plan to keep selling. Everything you made stays saved." },
+      { q: "How does the 3 day free trial work?", a: "Sign up with your email, build your online shop and add your products. After 3 days your shop pauses until you pick a plan. We keep it for 30 days, so you can pick a plan and carry on where you left off." },
       { q: "Do I need a credit card to start?", a: "No. You only add payment details when you choose a plan." },
       { q: "What is the difference between an Ecommerce Website and a Business Website?", a: "An Ecommerce Website sells products online with a cart, payments and delivery. A Business Website shows your business and takes enquiries and booking requests, with no online selling." },
     ],

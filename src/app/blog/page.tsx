@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import { Newspaper } from "lucide-react";
 import PageShell from "../PageShell";
 import { Band, GlassPage, Heading, Hero, Sec } from "../site/glass";
+import NewsletterForm from "../newsletter/NewsletterForm";
 
 export const metadata: Metadata = {
   title: "Blog: ideas to grow your online shop",
@@ -36,13 +37,7 @@ export default function BlogPage() {
               <li key={c.t} className="gx-card gx-lg"><h3>{c.t}</h3><p>{c.d}</p></li>
             ))}
           </ul>
-          <form action="/contact" method="get" className="gx-search gx-lgp !mt-10">
-            <input type="hidden" name="topic" value="newsletter" />
-            <label htmlFor="blog-email" className="sr-only">Your email address</label>
-            <input id="blog-email" name="email" type="email" required autoComplete="email" placeholder="Your email address" />
-            <button className="gx-btn gx-o gx-sm cursor-pointer" type="submit">Sign up</button>
-          </form>
-          <p className="gx-h2sub gx-center !text-[14px]">Once a month. Unsubscribe any time. See our <a href="/privacy">Privacy policy</a>.</p>
+          <div className="mt-10"><NewsletterForm id="blog-email" source="blog" look="page" /></div>
         </Sec>
         <Band title="Open your online shop today." accent="Pay nothing for 3 days." text="No credit card required. Cancel any time." secondary={{ href: "/contact", label: "Contact us" }} />
       </GlassPage>

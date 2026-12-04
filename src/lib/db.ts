@@ -1,4 +1,5 @@
 // src/lib/db.ts
+import { randomBytes } from "node:crypto";
 import { Pool } from "pg";
 import { connection } from "next/server";
 import { SERVICES_SEED, type Service } from "./services-seed";
@@ -65,6 +66,14 @@ async function ensureSchema(pool: Pool): Promise<void> {
           created_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
         );
         CREATE INDEX IF NOT EXISTS contact_messages_created_idx ON contact_messages (created_at);
+        CREATE TABLE IF NOT EXISTS newsletter_subscribers (
+          id SERIAL PRIMARY KEY,
+          email VARCHAR(190) NOT NULL UNIQUE,
+          token VARCHAR(64) NOT NULL UNIQUE,
+          source VARCHAR(40),
+          created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+          unsubscribed_at TIMESTAMPTZ
+        );
         CREATE TABLE IF NOT EXISTS catalog_snapshot (
           id SMALLINT PRIMARY KEY DEFAULT 1 CHECK (id = 1),
           data JSONB NOT NULL,
@@ -244,6 +253,37 @@ export async function saveContactMessage(input: ContactInput): Promise<boolean> 
     return true;
   } catch (err) {
     console.error("[db] saveContactMessage failed:", err);
+    return false;
+  }
+}
+
+/** Tips and news email list (footer and blog sign-up). Signing up again after unsubscribing re-subscribes. */
+export async function subscribeNewsletter(email: string, source: string): Promise<boolean> {
+  try {
+    const pool = await ready();
+    if (!pool) return false;
+    const token = randomBytes(24).toString("hex");
+    await pool.query(
+      `INSERT INTO newsletter_subscribers (email, token, source) VALUES ($1, $2, $3)
+       ON CONFLICT (email) DO UPDATE SET unsubscribed_at = NULL`,
+      [email.toLowerCase(), token, source.slice(0, 40)]
+    );
+    return true;
+  } catch (err) {
+    console.error("[db] subscribeNewsletter failed:", err);
+    return false;
+  }
+}
+
+/** The unsubscribe link in every tips email: /unsubscribe?t={token}. */
+export async function unsubscribeNewsletter(token: string): Promise<boolean> {
+  try {
+    const pool = await ready();
+    if (!pool || !/^[a-f0-9]{48}$/.test(token)) return false;
+    const r = await pool.query(`UPDATE newsletter_subscribers SET unsubscribed_at = COALESCE(unsubscribed_at, NOW()) WHERE token = $1`, [token]);
+    return (r.rowCount ?? 0) > 0;
+  } catch (err) {
+    console.error("[db] unsubscribeNewsletter failed:", err);
     return false;
   }
 }

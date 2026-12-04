@@ -127,7 +127,7 @@ export const NAV: NavEntry[] = [
         items: [
           { label: "Contact us", line: "Send us a message", href: "/contact", icon: "mail" },
           { label: "FAQs", line: "Answers to common questions", href: "/faqs", icon: "help" },
-          { label: "Chat with us", line: "Talk to the team", href: "/contact", icon: "chat" },
+          { label: "Email support", line: "support@twcarts.com", href: "mailto:support@twcarts.com", icon: "chat" },
           { label: "Hire an expert", line: "Find a partner to build your shop", href: "/partners/directory", icon: "search" },
           { label: "Become a partner", line: "Earn by recommending TWCarts", href: "/partners", icon: "building" },
         ],
@@ -165,18 +165,17 @@ export const FOOTER_COLUMNS: { title: string; links: { label: string; href: stri
     title: "Pricing",
     links: [
       { label: "Plans", href: "/pricing" },
-      { label: "Compare plans", href: "/pricing" },
-      { label: "3 day free trial", href: "/pricing" },
+      { label: "Apps in each plan", href: "/pricing#apps" },
+      { label: "3 day free trial", href: SIGNUP_URL },
       { label: "Move from Shopify", href: "/migrate/shopify" },
     ],
   },
   {
     title: "Help",
     links: [
-      { label: "Help centre", href: "/contact" },
       { label: "FAQs", href: "/faqs" },
       { label: "Contact us", href: "/contact" },
-      { label: "Chat with us", href: "/contact" },
+      { label: "Email support", href: "mailto:support@twcarts.com" },
     ],
   },
   {

@@ -187,6 +187,7 @@ export const PRIVACY: LegalDoc = {
       "**Messages and help tickets:** only as long as we need them to help you.",
       "**Partner reviews:** while the partner is listed, or until the reviewer removes them.",
       "**Security logs:** for a limited time, to protect accounts.",
+      "**Tips email list:** until you unsubscribe (every email has a link).",
       "**Phone alert tokens:** deleted when you switch alerts off, sign out or delete your account. Tokens that stop working are removed automatically.",
       "**Signed-in phone details:** kept with your account and deleted with it.",
     ] }] },

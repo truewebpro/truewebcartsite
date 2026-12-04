@@ -44,7 +44,7 @@ export function Domains() {
 }
 
 const FAQS = [
-  ["How does the 3 day free trial work?", "Sign up with your email, build your online shop and add your products. After 3 days, pick a plan to keep selling. Everything you made stays saved."],
+  ["How does the 3 day free trial work?", "Sign up with your email, build your online shop and add your products. After 3 days your shop pauses until you pick a plan. We keep it for 30 days, so you can pick a plan and carry on where you left off."],
   ["Do I need a credit card to start?", "No. You only add payment details when you choose a plan."],
   ["Can I sell to customers anywhere?", "Yes. Customers anywhere can visit your online shop and buy. You choose which countries you deliver to."],
   ["Can I use my own domain?", "Yes. Every plan includes a custom domain, so your online shop can live at your own address."],
