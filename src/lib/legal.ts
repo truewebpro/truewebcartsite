@@ -1,7 +1,7 @@
 // src/lib/legal.ts
 // Words for the legal pages (Terms, Privacy, Cookies, Data processing, Acceptable use).
 // First drafts agreed 03/12/2026; to be checked by a UK solicitor. Company number, registered office,
-// emails and the ICO number: COMPANY below (company details given 03/12/2026; ICO number to come).
+// emails and the ICO number: COMPANY below (company details 03/12/2026, ICO registration 04/12/2026).
 
 export type LegalBlock = { p: string } | { ul: string[] } | { ol: string[] } | { table: { head: string[]; rows: string[][] } };
 export interface LegalDoc {
@@ -19,7 +19,7 @@ export const COMPANY = {
   where: "England and Wales",
   number: "15007417",
   office: "6 Park Lane, Whitefield, United Kingdom, M45 7PB",
-  ico: "",
+  ico: "ZC319950",
   email: "support@twcarts.com",
 };
 
