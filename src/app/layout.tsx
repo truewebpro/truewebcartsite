@@ -5,6 +5,7 @@ import "./home/home.css";
 import "./home/mock.css";
 import "./site/glass.css";
 import RefLinks from "./site/RefLinks";
+import CookieConsent from "./site/CookieConsent";
 
 const jakarta = Plus_Jakarta_Sans({
   variable: "--font-jakarta",
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         {children}
         <RefLinks />
+        <CookieConsent />
       </body>
     </html>
   );

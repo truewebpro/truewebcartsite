@@ -154,7 +154,7 @@ export const PRIVACY: LegalDoc = {
         ["Messages", "Contact forms, chats, hire requests, help tickets", "To answer you and match you with a partner", "Legitimate interests"],
         ["Reviews of partners", "Rating, comment, first name, business name", "To show honest reviews in the partner directory", "Consent"],
         ["Usage and device data", "Pages viewed, IP address, browser, sign-in times", "To keep accounts secure, fix problems and improve TWCarts", "Legitimate interests"],
-        ["Referral data", "The partner link you arrived from", "To credit the right partner", "Legitimate interests"],
+        ["Referral data", "The partner link you arrived from", "To credit the right partner", "Consent (cookie)"],
         ["Tips and news emails", "Email address", "To send our monthly email", "Consent"],
       ] } },
       { p: "We never see full card numbers. Stripe and PayPal handle them." },
@@ -228,7 +228,8 @@ export const COOKIES: LegalDoc = {
   ],
   sections: [
     { h: "On truewebcart.com", blocks: [{ table: { head: ["Name", "What it does", "How long"], rows: [
-      ["twc_ref", "Set only when you arrive from a TWCarts partner's link. Remembers which partner sent you, so they're credited if you sign up", "90 days"],
+      ["twc_ref", "Remembers which TWCarts partner sent you, so they're credited if you sign up. Saved only if you choose Accept", "90 days"],
+      ["twc_consent", "Remembers your Accept or Reject choice, so we don't ask again. Strictly necessary", "6 months"],
       ["tw-theme", "Remembers if you chose light or dark mode. Kept in your browser's storage and never sent to us", "Until you clear it"],
     ] } }] },
     { h: "When you sign up or sign in", blocks: [
@@ -244,7 +245,8 @@ export const COOKIES: LegalDoc = {
       { p: "Each shop chooses its own cookies, for example for the cart, sign-in, and analytics or ads it turns on. Shops show their own cookie banner and policy. Contact the shop with any questions." },
     ] },
     { h: "Your choices", blocks: [
-      { p: "You can block or delete cookies in your browser settings, including twc_ref. If you block strictly necessary cookies, signing in won't work." },
+      { p: "If you arrive from a TWCarts partner's link, we ask before saving twc_ref. Choose Accept or Reject; if you reject, the partner is still credited if you sign up during that visit, but nothing is saved. Change your mind any time with \"Cookie settings\" at the bottom of every page." },
+      { p: "You can also block or delete cookies in your browser settings. If you block strictly necessary cookies, signing in won't work." },
       { p: `Questions? Contact us through ${CONTACT}. More about how we use data is in our [Privacy policy](/privacy).` },
     ] },
   ],

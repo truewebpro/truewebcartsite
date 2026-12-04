@@ -1,18 +1,21 @@
 "use client";
 // src/app/site/RefLinks.tsx
-// Partner Program: a visitor who came with ?ref=CODE has it remembered for 90 days (cookie set in src/proxy.ts).
-// Every sign-up link on the site then carries the code, so the new shop is linked to that partner.
-import { useEffect } from "react";
+// Partner Program: a visitor who came with ?ref=CODE has it kept for this visit, and for 90 days if they accept the
+// cookie (src/app/site/consent.ts). Every sign-up link on the site then carries the code, so the new shop is linked to that partner.
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import { ADMIN_URL } from "./links";
-
-function refCode(): string | null {
-  const m = document.cookie.match(/(?:^|;\s*)twc_ref=([A-Za-z0-9]{2,30})/);
-  return m ? m[1] : null;
-}
+import { refCode } from "./consent";
 
 export default function RefLinks() {
   const path = usePathname();
+
+  const [n, bump] = useState(0);
+  useEffect(() => {
+    const again = () => bump((n) => n + 1);
+    window.addEventListener("twc:ref", again);
+    return () => window.removeEventListener("twc:ref", again);
+  }, []);
 
   useEffect(() => {
     const ref = refCode();
@@ -28,7 +31,7 @@ export default function RefLinks() {
     const watch = new MutationObserver(tag);
     watch.observe(document.body, { childList: true, subtree: true });
     return () => watch.disconnect();
-  }, [path]);
+  }, [path, n]);
 
   return null;
 }
