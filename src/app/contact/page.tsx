@@ -30,6 +30,7 @@ export default async function ContactPage({ searchParams }: Props) {
     { slug: "migration", title: "Moving my online shop to TWCarts" },
     ...services.map((s) => ({ slug: s.slug, title: s.title })),
     { slug: "something-else", title: "Something else" },
+    { slug: "delete-account", title: "Delete my account" },
   ];
   const requested = Array.isArray(sp.service) ? sp.service[0] : sp.service;
   const defaultService = options.some((s) => s.slug === requested) ? (requested as string) : "";

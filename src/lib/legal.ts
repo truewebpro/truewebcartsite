@@ -22,7 +22,7 @@ export const COMPANY = {
   ico: "",
 };
 
-const UPDATED = "3 Dec 2026";
+const UPDATED = "4 Dec 2026";
 const CONTACT = "[our contact form](/contact)";
 const who = [
   `${COMPANY.name}, a company registered in ${COMPANY.where}`,
@@ -90,7 +90,7 @@ export const TERMS: LegalDoc = {
       { p: "We work to keep TWCarts available all the time, but we can't promise it will never be down. We may pause it for planned work, ideally at quiet times and with notice. We improve TWCarts often, and may change or retire features." },
     ] },
     { h: "13. Suspending or closing accounts", blocks: [
-      { p: "We may suspend or close your shop, with notice where we can, if you break these terms, don't pay, put others at risk or the law requires it. You can close your account any time." },
+      { p: "We may suspend or close your shop, with notice where we can, if you break these terms, don't pay, put others at risk or the law requires it. [You can close your account any time](/delete-account)." },
     ] },
     { h: "14. Our rights", blocks: [
       { p: "TWCarts, its software, designs, templates and brand belong to us or our licensors. You may use them only to run your shop. Don't copy, resell or reverse-engineer TWCarts." },
@@ -140,6 +140,7 @@ export const PRIVACY: LegalDoc = {
         "Shop owners and their staff who use TWCarts",
         "TWCarts partners and their team members",
         "People who contact us, ask to hire a partner or leave a review of a partner",
+        "People who use the TW Cart mobile app",
       ] },
       { p: "**Shoppers on a TWCarts shop:** each shop decides what it collects from its customers and has its own privacy policy. For that data the shop is in charge (the controller) and we only process it on the shop's behalf. Questions about it go to the shop first." },
     ] },
@@ -157,26 +158,41 @@ export const PRIVACY: LegalDoc = {
       ] } },
       { p: "We never see full card numbers. Stripe and PayPal handle them." },
     ] },
-    { h: "4. Who we share it with", blocks: [
+    { h: "4. The TW Cart mobile app", blocks: [
+      { p: "Shop owners and their staff use the TW Cart app to run their shop from a phone or tablet (iPhone, iPad and Android). It uses data like this:" },
+      { ul: [
+        "**Signing in:** you sign in with your email and password, which TWCarts checks. The app then keeps a sign-in token on your phone so you stay signed in. If you tick \"Remember me\", the app keeps only your email address on the phone. When you sign in, the app also sends your phone's make and model, its system (iOS or Android) and the app version, so you can see which phones are signed in.",
+        "**Phone alerts:** if you allow alerts, the app sends a notification token for your phone to your shop's TWCarts system. We use it only to send you alerts about new orders, chats and stock, through Firebase Cloud Messaging (Google) and Apple's push service. Switching alerts off in the app, or signing out, removes the token from the shop you're using.",
+        "**Camera:** used only when you choose to scan a barcode or tracking number, or to take a photo (for example for a product or a help request). Scanning happens on your phone. Photos are only uploaded when you save or send them.",
+        "**Face ID and fingerprint:** if you turn on unlocking with Face ID, Touch ID or your fingerprint, your phone checks it. We never receive or store biometric data.",
+        "**Your shop's data:** the orders, customers and products you see in the app are the same data as in the web admin. For your shoppers' data the shop is the controller and we are the processor (see our [Data processing terms](/data-processing)).",
+        "**No ads or tracking:** the app shows no ads, uses no advertising IDs, doesn't track you across other apps or websites, and we never sell your data.",
+        "**Crash and diagnostics data:** the app collects none. Apple or Google may share crash reports with us if you agreed to that in your phone settings.",
+      ] },
+      { p: "To delete your account and the data in the app, see [Delete your account](/delete-account)." },
+    ] },
+    { h: "5. Who we share it with", blocks: [
       { p: "We don't sell personal data. We share it only with companies that help us run TWCarts, under contracts that protect it:" },
       { table: { head: ["Company", "What for"], rows: PROCESSORS } },
       { p: "We may also share data with TWCarts partners you choose to work with, our professional advisers, or authorities when the law requires it." },
     ] },
-    { h: "5. Data outside the UK", blocks: [
+    { h: "6. Data outside the UK", blocks: [
       { p: "Some of these companies store or reach data outside the UK, including in the EU and the US. When that happens we use safeguards UK law accepts, such as the UK's International Data Transfer Agreement or the UK Extension to the EU-US Data Privacy Framework." },
     ] },
-    { h: "6. How long we keep it", blocks: [{ ul: [
+    { h: "7. How long we keep it", blocks: [{ ul: [
       "**Account and shop data:** while your account is open, then 30 days after it closes, then deleted.",
       "**Free trial shops not paid for:** removed 30 days after the trial ends.",
       "**Invoices and payment records:** 6 years, for tax law.",
       "**Messages and help tickets:** only as long as we need them to help you.",
       "**Partner reviews:** while the partner is listed, or until the reviewer removes them.",
       "**Security logs:** for a limited time, to protect accounts.",
+      "**Phone alert tokens:** deleted when you switch alerts off, sign out or delete your account. Tokens that stop working are removed automatically.",
+      "**Signed-in phone details:** kept with your account and deleted with it.",
     ] }] },
-    { h: "7. Keeping it safe", blocks: [
+    { h: "8. Keeping it safe", blocks: [
       { p: "Each shop has its own database. Data is encrypted in transit, passwords are stored scrambled, payment secrets are encrypted, and staff access is limited to what they need. Partners can turn on two-step sign-in." },
     ] },
-    { h: "8. Your rights", blocks: [
+    { h: "9. Your rights", blocks: [
       { p: "You can ask us to:" },
       { ul: [
         "give you a copy of your data",
@@ -186,15 +202,16 @@ export const PRIVACY: LegalDoc = {
         "send it to you or another company in a common format",
         "stop using it where you gave consent (this doesn't affect what we did before)",
       ] },
+      { p: "To delete your account, follow the steps on [Delete your account](/delete-account)." },
       { p: `Contact us through ${CONTACT}. We'll reply within one month. If you're unhappy with how we handle your data, you can complain to the Information Commissioner's Office at [ico.org.uk](https://ico.org.uk) or on 0303 123 1113.` },
     ] },
-    { h: "9. Emails from us", blocks: [
+    { h: "10. Emails from us", blocks: [
       { p: "We send emails about your account, payments and security; these are part of the service. Tips and news emails are optional; every one has an unsubscribe link." },
     ] },
-    { h: "10. Children", blocks: [
+    { h: "11. Children", blocks: [
       { p: "TWCarts is for businesses and people aged 18 or over. We don't knowingly collect data from children." },
     ] },
-    { h: "11. Changes", blocks: [
+    { h: "12. Changes", blocks: [
       { p: "We'll update this policy when how we use data changes, and show the date at the top. For big changes we'll tell account holders by email. See also our [Cookie policy](/cookies)." },
     ] },
   ],
@@ -323,6 +340,41 @@ export const ACCEPTABLE_USE: LegalDoc = {
     ] },
     { h: "Report a problem", blocks: [
       { p: `Seen a shop breaking these rules? Tell us through ${CONTACT}, with the shop address and what you found.` },
+    ] },
+  ],
+};
+
+export const DELETE_ACCOUNT: LegalDoc = {
+  title: "Delete your account",
+  description: "How to delete your TWCarts account, including the TW Cart app, what we delete and what we have to keep.",
+  lead: "How to delete your TWCarts account, what we delete and what the law makes us keep.",
+  updated: UPDATED,
+  intro: [
+    { p: "This page is for people with a TWCarts account: shop owners, their staff and TWCarts partners, including people who use the TW Cart mobile app." },
+  ],
+  sections: [
+    { h: "How to delete your account", blocks: [
+      { ol: [
+        "**Shop owners:** cancel your plan first in Settings › Plan, so you aren't charged again.",
+        "**Ask us to delete it:** send a request through our [contact form](/contact?service=delete-account), from the email address on your account. Or sign in and ask from Help and support in your admin.",
+        "We email you to confirm it's really you before we delete anything.",
+      ] },
+    ] },
+    { h: "Staff", blocks: [
+      { p: "The shop owner can remove you in Settings › Staff. You can also ask us, using the steps above." },
+    ] },
+    { h: "What happens next", blocks: [{ ul: [
+      "Access stops straight away.",
+      "Your account, shops, products, customers, orders, files and phone alert tokens are deleted within 30 days.",
+      "Download anything you need before you ask, for example your product list.",
+    ] }] },
+    { h: "What we keep", blocks: [{ ul: [
+      "Invoices and payment records, for 6 years, because tax law says we must.",
+      "Anything else the law makes us keep, only for as long as it does.",
+      "Totals with no personal details, which can't identify you.",
+    ] }] },
+    { h: "Shoppers of a TWCarts shop", blocks: [
+      { p: "If you have an account with a shop that uses TWCarts, contact that shop to delete it. The shop owner can delete your account in their admin. See our [Privacy policy](/privacy) for more." },
     ] },
   ],
 };

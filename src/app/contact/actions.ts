@@ -70,7 +70,8 @@ export async function submitContact(
     email,
     business: business ? business.slice(0, 190) : null,
     serviceSlug: service,
-    message,
+    // marked so it stands out in the contact inbox (also filed under service "delete-account")
+    message: service === "delete-account" ? `[ACCOUNT DELETION REQUEST] ${message}` : message,
     wantsCall,
   });
 
