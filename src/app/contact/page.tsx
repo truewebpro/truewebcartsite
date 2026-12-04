@@ -1,7 +1,8 @@
 // src/app/contact/page.tsx
 // Contact page, built from the approved liquid glass mockup.
 import type { Metadata } from "next";
-import { FileText, Phone, LifeBuoy } from "lucide-react";
+import { FileText, Phone, LifeBuoy, Mail } from "lucide-react";
+import { COMPANY } from "@/lib/legal";
 import PageShell from "../PageShell";
 import { getServices } from "@/lib/db";
 import ContactForm from "./ContactForm";
@@ -52,6 +53,10 @@ export default async function ContactPage({ searchParams }: Props) {
                 <div className="gx-way gx-lg">
                   <Ico color="#0F6B3A"><Phone size={20} /></Ico>
                   <div><b>Prefer to talk?</b><small>Tick the box on the form and we will call you</small></div>
+                </div>
+                <div className="gx-way gx-lg">
+                  <Ico color="#7A3FD6"><Mail size={20} /></Ico>
+                  <div><b>Email us</b><small><a href={`mailto:${COMPANY.email}`} className="underline">{COMPANY.email}</a></small></div>
                 </div>
                 <div className="gx-way gx-lg">
                   <Ico color="#D92A04"><LifeBuoy size={20} /></Ico>

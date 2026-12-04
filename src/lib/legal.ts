@@ -20,10 +20,11 @@ export const COMPANY = {
   number: "15007417",
   office: "6 Park Lane, Whitefield, United Kingdom, M45 7PB",
   ico: "",
+  email: "support@twcarts.com",
 };
 
 const UPDATED = "4 Dec 2026";
-const CONTACT = "[our contact form](/contact)";
+const CONTACT = `[our contact form](/contact) or by email at [${COMPANY.email}](mailto:${COMPANY.email})`;
 const who = [
   `${COMPANY.name}, a company registered in ${COMPANY.where}`,
   COMPANY.number && `company number ${COMPANY.number}`,
@@ -356,7 +357,7 @@ export const DELETE_ACCOUNT: LegalDoc = {
     { h: "How to delete your account", blocks: [
       { ol: [
         "**Shop owners:** cancel your plan first in Settings › Plan, so you aren't charged again.",
-        "**Ask us to delete it:** send a request through our [contact form](/contact?service=delete-account), from the email address on your account. Or sign in and ask from Help and support in your admin.",
+        "**Ask us to delete it:** send a request through our [contact form](/contact?service=delete-account), or email [support@twcarts.com](mailto:support@twcarts.com), from the email address on your account. Or sign in and ask from Help and support in your admin.",
         "We email you to confirm it's really you before we delete anything.",
       ] },
     ] },
