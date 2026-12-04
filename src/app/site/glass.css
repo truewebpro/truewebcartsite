@@ -722,3 +722,26 @@ table.gx-apps tr.gx-cat th{padding:16px 18px 8px;text-align:left;font-size:12.5p
 .gx-legaltable th,.gx-legaltable td{text-align:left;vertical-align:top;padding:11px 14px;border-top:1px solid var(--gx-line)}
 .gx-legaltable thead th{border-top:0;background:var(--gx-soft);color:var(--gx-text);font-weight:800}
 .gx-legaltable tbody th{color:var(--gx-text);font-weight:700}
+
+/* ---- Cookie consent (partner link visitors only) ---- */
+.gx-ck-wrap{position:fixed;inset:auto 0 0 0;z-index:60;font-family:var(--font-jakarta),Arial,sans-serif}
+.gx-ck-dim{display:none}
+.gx-ck{display:flex;align-items:center;gap:24px;padding:16px max(28px,calc((100vw - 1200px)/2)) calc(16px + env(safe-area-inset-bottom));background:var(--gx-card);border-top:1px solid var(--gx-line);box-shadow:0 -10px 40px rgba(11,47,102,.12)}
+.gx-ck-txt{flex:1;min-width:0}
+.gx-ck h2{margin:0 0 2px;font-size:16px;font-weight:800;color:var(--gx-text)}
+.gx-ck p{margin:0;font-size:14px;line-height:1.5;color:var(--gx-body)}
+.gx-ck p a{color:var(--gx-text);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.gx-ck-btns{display:flex;gap:10px;flex:none}
+.gx-ck-btns .gx-btn{min-width:120px;justify-content:center}
+.gx-ck-btns .gx-g{border:1.5px solid var(--gx-text)}
+.gx-ck-chip{display:inline-flex;align-items:center;gap:6px;margin-bottom:6px;padding:3px 10px;border-radius:99px;font-size:12.5px;font-weight:700;background:#E7F5EC;color:#0F6B3A}
+.gx-ck-chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.gx-ck-chip.no{background:#FDECE8;color:#B42318}
+.gx-ck-chip.none{background:var(--gx-soft);color:var(--gx-muted)}
+@media(max-width:639px){
+  .gx-ck-wrap{inset:0;display:grid;place-items:center;padding:16px}
+  .gx-ck-dim{display:block;position:absolute;inset:0;background:rgba(8,31,69,.38)}
+  .gx-ck{position:relative;flex-direction:column;align-items:stretch;gap:16px;width:100%;max-width:400px;padding:22px;border:1px solid var(--gx-card-b);border-radius:24px;text-align:center;box-shadow:0 24px 60px rgba(8,31,69,.3)}
+  .gx-ck-btns{flex-direction:column}
+  .gx-ck-btns .gx-btn{width:100%}
+}

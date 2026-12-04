@@ -3,6 +3,7 @@ import Link from "next/link";
 import { FOOTER_COLUMNS, SIGNUP_URL } from "./links";
 import { SocialIcons } from "./icons";
 import { COMPANY } from "@/lib/legal";
+import CookieSettingsLink from "./CookieSettingsLink";
 import SectionBg from "../home/SectionBg";
 
 /** Call to action strip, moving colour line, tips sign-up and link columns. No logo, no app badges. */
@@ -85,10 +86,11 @@ export default function SiteFooter() {
             <br />
             Registered in {COMPANY.where}, company number {COMPANY.number}.
           </span>
-          <span className="flex gap-5">
+          <span className="flex flex-wrap gap-x-5 gap-y-2">
             <Link href="/terms" className="hover:text-[var(--h-text)]">Terms</Link>
             <Link href="/privacy" className="hover:text-[var(--h-text)]">Privacy</Link>
             <Link href="/cookies" className="hover:text-[var(--h-text)]">Cookies</Link>
+            <CookieSettingsLink />
           </span>
         </div>
       </div>
