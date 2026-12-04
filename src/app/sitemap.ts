@@ -9,7 +9,7 @@ const BASE = (process.env.SITE_URL ?? "https://www.truewebcart.com").replace(/\/
 const PAGES = [
   "", "/online-shop", "/websites", "/pricing", "/templates", "/app-store", "/domains", "/mobile-app",
   "/migrate", "/services", "/partners", "/partners/directory", "/partners/hire", "/faqs", "/contact",
-  "/about", "/blog", "/terms", "/privacy", "/cookies", "/data-processing", "/acceptable-use",
+  "/about", "/blog", "/terms", "/privacy", "/cookies", "/data-processing", "/acceptable-use", "/delete-account",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

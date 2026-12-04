@@ -188,6 +188,7 @@ export const FOOTER_COLUMNS: { title: string; links: { label: string; href: stri
       { label: "Terms", href: "/terms" },
       { label: "Privacy", href: "/privacy" },
       { label: "Cookies", href: "/cookies" },
+      { label: "Delete your account", href: "/delete-account" },
     ],
   },
 ];

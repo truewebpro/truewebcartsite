@@ -17,6 +17,7 @@ function Inline({ text }: { text: string }) {
     if (m.index > last) out.push(text.slice(last, m.index));
     if (m[1]) out.push(<strong key={m.index}>{m[1]}</strong>);
     else if (m[3].startsWith("/")) out.push(<Link key={m.index} href={m[3]}>{m[2]}</Link>);
+    else if (m[3].startsWith("mailto:")) out.push(<a key={m.index} href={m[3]}>{m[2]}</a>);
     else out.push(<a key={m.index} href={m[3]} rel="noopener noreferrer" target="_blank">{m[2]}</a>);
     last = re.lastIndex;
   }
