@@ -4,6 +4,7 @@ import { FOOTER_COLUMNS, SIGNUP_URL } from "./links";
 import { SocialIcons } from "./icons";
 import { COMPANY } from "@/lib/legal";
 import CookieSettingsLink from "./CookieSettingsLink";
+import NewsletterForm from "../newsletter/NewsletterForm";
 import SectionBg from "../home/SectionBg";
 
 /** Call to action strip, moving colour line, tips sign-up and link columns. No logo, no app badges. */
@@ -41,22 +42,7 @@ export default function SiteFooter() {
           <div>
             <p className="text-[18px] font-extrabold text-[var(--h-text)]">Get tips and news</p>
             <p className="mt-1.5 mb-3.5 text-[15px] text-[var(--h-muted)]">Ideas to grow your online shop, once a month.</p>
-            <form action="/contact" method="get" className="flex gap-2 max-w-[400px]">
-              <input type="hidden" name="topic" value="newsletter" />
-              <label htmlFor="footer-email" className="sr-only">Your email address</label>
-              <input
-                id="footer-email"
-                name="email"
-                type="email"
-                required
-                autoComplete="email"
-                placeholder="Your email address"
-                className="min-w-0 flex-1 px-4 py-3 rounded-full bg-[var(--h-input)] border-[1.5px] border-[var(--h-input-bd)] text-[15px] text-[var(--h-text)] placeholder:text-[var(--h-soft)]"
-              />
-              <button type="submit" className="px-5 py-3 rounded-full bg-cta text-white text-[14px] font-extrabold shrink-0">
-                Sign up
-              </button>
-            </form>
+            <NewsletterForm id="footer-email" source="footer" />
             <div className="mt-6">
               <SocialIcons />
             </div>
@@ -86,7 +72,7 @@ export default function SiteFooter() {
             <br />
             Registered in {COMPANY.where}, company number {COMPANY.number}.
           </span>
-          <span className="flex flex-wrap gap-x-5 gap-y-2">
+          <span className="flex flex-wrap items-baseline gap-x-5 gap-y-2">
             <Link href="/terms" className="hover:text-[var(--h-text)]">Terms</Link>
             <Link href="/privacy" className="hover:text-[var(--h-text)]">Privacy</Link>
             <Link href="/cookies" className="hover:text-[var(--h-text)]">Cookies</Link>
