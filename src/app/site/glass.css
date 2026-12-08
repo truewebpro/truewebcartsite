@@ -295,7 +295,7 @@ table.gx-apps tr.gx-cat td{font-weight:800;font-size:12.5px;color:var(--gx-muted
 /* forms */
 .gx-form{border-radius:28px;padding:28px}
 @media(min-width:900px){.gx-form{padding:36px}}
-.gx-field{display:grid;gap:7px;margin-top:16px}
+.gx-field{display:grid;gap:7px;margin-top:16px;align-content:start}
 .gx-field:first-child{margin-top:0}
 .gx-field label{font-size:13.5px;font-weight:800;color:var(--gx-text)}
 .gx-field input,.gx-field select,.gx-field textarea{width:100%;font:inherit;font-size:15px;color:var(--gx-text);padding:13px 15px;border-radius:14px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.7);box-shadow:inset 0 1px 2px rgba(11,47,102,.06)}
@@ -303,6 +303,7 @@ table.gx-apps tr.gx-cat td{font-weight:800;font-size:12.5px;color:var(--gx-muted
 .gx-field textarea{min-height:120px;resize:vertical}
 .gx-field input:focus,.gx-field select:focus,.gx-field textarea:focus{outline:2px solid #2A6DF4;outline-offset:1px}
 .gx-row2{display:grid;gap:16px}
+.gx-row2>.gx-field{margin-top:0}
 @media(min-width:640px){.gx-row2{grid-template-columns:1fr 1fr}.gx-row2 .gx-field{margin-top:0}}
 .gx-ways{display:grid;gap:12px;margin-top:26px}
 .gx-way{display:flex;gap:14px;align-items:center;border-radius:18px;padding:14px 16px}
@@ -745,3 +746,9 @@ table.gx-apps tr.gx-cat th{padding:16px 18px 8px;text-align:left;font-size:12.5p
   .gx-ck-btns{flex-direction:column}
   .gx-ck-btns .gx-btn{width:100%}
 }
+
+/* ---- Form selects: same box as text inputs, own chevron ---- */
+.gx-field input,.gx-field select{line-height:1.4;min-height:50px}
+.gx-field select{-webkit-appearance:none;appearance:none;padding-right:44px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23081F45' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:16px}
+[data-theme="dark"] .gx-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23FFFFFF' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")}
+.gx-field select option{color:#081F45;background:#fff}
