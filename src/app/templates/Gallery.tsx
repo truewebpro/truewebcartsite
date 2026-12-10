@@ -6,7 +6,11 @@ import Image from "next/image";
 import { SIGNUP_URL } from "../site/links";
 import { TEMPLATES, type Tpl } from "./data";
 
-const LOOKS = ["Clean", "Bold", "Boutique"];
+const LOOKS = [
+  { key: "clean", name: "Clean", desc: "Light and simple: a photo banner, delivery promises and best sellers in a grid." },
+  { key: "bold", name: "Bold", desc: "Confident: a full-width banner, strong colours and best sellers in a slider." },
+  { key: "boutique", name: "Boutique", desc: "Elegant: soft colours, serif headings, your favourites and your story." },
+];
 const designUrl = (key: string) => `${SIGNUP_URL}?type=website&template=${encodeURIComponent(key)}`;
 
 export default function Gallery() {
@@ -64,14 +68,15 @@ export default function Gallery() {
         </>
       ) : (
         <>
-          <p className="tg-note">Three looks for online shops, each shown with products for your category.</p>
+          <p className="tg-note">Three looks for online shops. When you start, you see your look with photos for what you sell.</p>
           <div className="tg-grid">
-            {LOOKS.map((n) => (
-              <article key={n} className="tg-card">
-                <div className="tg-shot tg-empty">Coming soon</div>
+            {LOOKS.map((l) => (
+              <article key={l.key} className="tg-card">
+                <div className="tg-shot"><Image src={`/templates/${l.key}/hero.webp`} alt={`${l.name} shop look`} fill sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 380px" className="object-cover" /></div>
                 <div className="tg-body">
-                  <div className="tg-row"><h3>{n}</h3><span className="tg-free tg-soon">Soon</span></div>
+                  <div className="tg-row"><h3>{l.name}</h3><span className="tg-free">Free</span></div>
                   <p className="tg-cat">Online shop</p>
+                  <p className="tg-pages">{l.desc}</p>
                   <div className="tg-acts"><a className="gx-btn gx-o gx-sm" href={`${SIGNUP_URL}?type=shop`}>Start a shop free</a></div>
                 </div>
               </article>
