@@ -1,29 +1,20 @@
 // src/app/templates/page.tsx
-// Templates page: the templates in the Store Builder, and how templates work.
+// Templates page: website templates by kind of business, shop looks, and how it works.
 import type { Metadata } from "next";
-import Image from "next/image";
-import Link from "next/link";
 import { LayoutTemplate } from "lucide-react";
 import PageShell from "../PageShell";
-import { DEMO_SHOP_URL, SIGNUP_URL } from "../site/links";
+import Gallery from "./Gallery";
 import { Band, GlassPage, Heading, Hero, Sec } from "../site/glass";
 
 export const metadata: Metadata = {
   title: "Templates",
-  description: "Templates for online shops and business websites. Pick a look and change it any time; your content stays.",
+  description: "Free designs for business websites and online shops. Pick one made for your business; we put your name and colours on it and build it in minutes.",
 };
 
-const SOON = [
-  { name: "Atelier", kind: "Online shop: fashion", bg: "linear-gradient(135deg,#E3E7F2,#C9D3EA)" },
-  { name: "Lumen", kind: "Salon and beauty", bg: "linear-gradient(135deg,#F1DDF0,#D9C3EE)" },
-  { name: "Harbour", kind: "Wholesale and trade", bg: "linear-gradient(135deg,#D8EDE3,#BCDCCD)" },
-  { name: "Crumb", kind: "Bakery and cafe", bg: "linear-gradient(135deg,#F4E9D2,#E6D0A8)" },
-];
-
 const HOW = [
-  { t: "Pick one", d: "Choose a template in the Store Builder and see it with your own logo and colours." },
-  { t: "Make it yours", d: "Change colours, fonts and sections with a live preview. No code needed." },
-  { t: "Switch any time", d: "Try another template whenever you like. Your old design is saved so you can go back." },
+  { t: "Pick a design", d: "Choose the one made for your business and see it with your name and colours." },
+  { t: "Start free for 3 days", d: "No card needed. We build your website or online shop while you wait." },
+  { t: "Make it yours", d: "Change text, photos and colours yourself, or ask AI to do it for you." },
 ];
 
 export default function TemplatesPage() {
@@ -32,34 +23,14 @@ export default function TemplatesPage() {
       <GlassPage>
         <Hero>
           <span className="gx-pill"><LayoutTemplate size={14} aria-hidden /> Templates</span>
-          <h1 className="gx-h1">Pick a look. Keep your content.</h1>
-          <p className="gx-lead">Start from a template made for your kind of business. Change it any time; your products, pages and logo stay.</p>
-          <div className="gx-cta justify-center">
-            <Link className="gx-btn gx-o" href={SIGNUP_URL}>Start 3 days free</Link>
-            <a className="gx-btn gx-g" href={DEMO_SHOP_URL} target="_blank" rel="noopener">See a live demo</a>
-          </div>
+          <h1 className="gx-h1">A design for your business, ready today</h1>
+          <p className="gx-lead">Pick a design made for your kind of business. We put your name and colours on it and build it for you in minutes. Change anything later.</p>
         </Hero>
         <Sec tone="a">
-          <div className="gx-cards gx-c3 !mt-0">
-            <article className="gx-card gx-lg gx-tcard">
-              <div className="gx-tshot"><Image src="/home/photos/banner.webp" alt="Marisol template" fill sizes="400px" className="object-cover" /></div>
-              <div className="gx-tbody"><div><h3>Marisol</h3><p>Restaurant website</p></div><span className="gx-tag">Free</span></div>
-            </article>
-            {SOON.map((t) => (
-              <article key={t.name} className="gx-card gx-lg gx-tcard">
-                <div className="gx-tshot" style={{ background: t.bg }} aria-hidden />
-                <div className="gx-tbody"><div><h3>{t.name}</h3><p>{t.kind}</p></div><span className="gx-tag gx-s">Coming soon</span></div>
-              </article>
-            ))}
-            <article className="gx-card gx-lg flex flex-col justify-center">
-              <h3 className="!m-0">Need something specific?</h3>
-              <p>We can design a template just for your business.</p>
-              <Link className="gx-btn gx-g gx-sm mt-4 self-start" href="/services/web-design">See Web Design</Link>
-            </article>
-          </div>
+          <Gallery />
         </Sec>
         <Sec tone="b">
-          <Heading title="How templates work" />
+          <Heading title="How it works" />
           <ol className="gx-cards gx-c3 list-none p-0">
             {HOW.map((s, i) => (
               <li key={s.t} className="gx-card gx-lg">
@@ -70,7 +41,7 @@ export default function TemplatesPage() {
             ))}
           </ol>
         </Sec>
-        <Band title="Open your online shop today." accent="Pay nothing for 3 days." text="No credit card required. Cancel any time." />
+        <Band title="Your website or online shop, today." accent="Pay nothing for 3 days." text="No credit card required. Cancel any time." />
       </GlassPage>
     </PageShell>
   );
