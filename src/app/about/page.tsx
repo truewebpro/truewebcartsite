@@ -63,7 +63,7 @@ export default function AboutPage() {
         </Sec>
         <Sec tone="b">
           <ul className="gx-cards gx-c3 list-none p-0">
-            <li className="gx-card gx-lg"><h3>Moving from somewhere else?</h3><p>We bring your products, customers and orders across from Shopify, Wix, WooCommerce or OpenCart.</p><Link className="gx-btn gx-g gx-sm mt-4 self-start" href="/migrate">See how moving works</Link></li>
+            <li className="gx-card gx-lg"><h3>Migrating from somewhere else?</h3><p>We bring your products, customers and orders across from Shopify, Wix, WooCommerce or OpenCart.</p><Link className="gx-btn gx-g gx-sm mt-4 self-start" href="/migrate">See how moving works</Link></li>
             <li className="gx-card gx-lg"><h3>Need someone to build it?</h3><p>Hire a TWCarts partner, or ask our own team for a fixed quote.</p><Link className="gx-btn gx-g gx-sm mt-4 self-start" href="/partners/directory">Find a partner</Link></li>
             <li className="gx-card gx-lg"><h3>Build shops for clients?</h3><p>Join the Partner Program and earn on every store you bring.</p><Link className="gx-btn gx-g gx-sm mt-4 self-start" href="/partners">Join the Partner Program</Link></li>
           </ul>

@@ -167,7 +167,7 @@ export const FOOTER_COLUMNS: { title: string; links: { label: string; href: stri
       { label: "Plans", href: "/pricing" },
       { label: "Apps in each plan", href: "/pricing#apps" },
       { label: "3 day free trial", href: SIGNUP_URL },
-      { label: "Move from Shopify", href: "/migrate/shopify" },
+      { label: "Migrate from Shopify", href: "/migrate/shopify" },
     ],
   },
   {

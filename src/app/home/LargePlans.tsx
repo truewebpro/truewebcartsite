@@ -28,7 +28,7 @@ const COPY: Record<string, { tag: string; lines: (apps: number) => string[] }> =
       "Sales reps with commission",
       "Sell as a dropship supplier",
       "Unlimited AI chats (fair use)",
-      "Account manager and free move from Shopify",
+      "Account manager and free migration from Shopify",
     ],
   },
 };

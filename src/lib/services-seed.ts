@@ -75,7 +75,7 @@ export const SERVICES_SEED: Service[] = [
       "Online shops on TWCarts or custom-built",
       "Custom features, apps and checkout changes",
       "Payments, delivery and email set up",
-      "Product and customer data moved across",
+      "Product and customer data migrated across",
       "Faster checkout and more sales",
     ],
     icon: "ShoppingCart",

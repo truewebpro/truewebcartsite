@@ -30,9 +30,9 @@ export const FAQ_GROUPS: FaqGroup[] = [
   },
   {
     id: "moving",
-    title: "Moving to TWCarts",
+    title: "Migrating to TWCarts",
     items: [
-      { q: "Can I move my online shop from Shopify, Wix, WooCommerce or OpenCart?", a: "Yes. We move your products, customers and orders for you, and your old shop stays open until you switch." },
+      { q: "Can I migrate my online shop from Shopify, Wix, WooCommerce or OpenCart?", a: "Yes. We migrate your products, customers and orders for you, and your old shop stays open until you switch." },
       { q: "Will I lose my Google ranking?", a: "We redirect your old links to the new pages, so search engines and customers find you in the same places." },
     ],
   },

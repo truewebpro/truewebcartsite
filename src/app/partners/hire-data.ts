@@ -1,6 +1,6 @@
 // Shared by the directory, profiles and the Hire a partner form (client and server).
 export const NEEDS: [string, string][] = [
-  ["shop", "A new online shop"], ["website", "A business website"], ["move", "Move my shop to TWCarts"], ["design", "Design changes"], ["other", "Something else"],
+  ["shop", "A new online shop"], ["website", "A business website"], ["move", "Migrate my shop to TWCarts"], ["design", "Design changes"], ["other", "Something else"],
 ];
 export const BUDGETS: [string, string][] = [
   ["under_500", "Under £500"], ["500_1500", "£500 to £1,500"], ["1500_5000", "£1,500 to £5,000"], ["over_5000", "Over £5,000"], ["unsure", "Not sure"],
