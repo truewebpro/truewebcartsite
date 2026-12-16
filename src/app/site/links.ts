@@ -129,7 +129,7 @@ export const NAV: NavEntry[] = [
           { label: "FAQs", line: "Answers to common questions", href: "/faqs", icon: "help" },
           { label: "Email support", line: "support@truewebcart.com", href: "mailto:support@truewebcart.com", icon: "chat" },
           { label: "Hire an expert", line: "Find a partner to build your shop", href: "/partners/directory", icon: "search" },
-          { label: "Become a partner", line: "Earn by recommending TWCarts", href: "/partners", icon: "building" },
+          { label: "Become a partner", line: "Earn by recommending TrueWebCart", href: "/partners", icon: "building" },
         ],
       },
     ],

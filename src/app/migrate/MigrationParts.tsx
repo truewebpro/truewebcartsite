@@ -39,7 +39,7 @@ export function HowItWorks({ from, tone = "b" }: { from?: string; tone?: "a" | "
     { t: "Tell us your shop", d: `Send us your ${from ? `${from} ` : "shop "}address. We reply with a plan and a fixed price.` },
     { t: "We copy everything", d: "Products, customers and orders come across behind a password page." },
     { t: "You check it", d: "Look through your new online shop and tell us what to change." },
-    { t: "Switch over", d: "We point your domain to TWCarts. Old links keep working." },
+    { t: "Switch over", d: "We point your domain to TrueWebCart. Old links keep working." },
   ];
   return (
     <Sec tone={tone}>

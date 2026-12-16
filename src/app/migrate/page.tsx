@@ -9,8 +9,8 @@ import { Band, GlassPage, Hero, Sec } from "../site/glass";
 import { HowItWorks, OtherPlatforms, QUOTE_HREF, WhatMoves } from "./MigrationParts";
 
 export const metadata: Metadata = {
-  title: "Migrate your online shop to TWCarts",
-  description: "Migrate from Shopify, Wix, WooCommerce or OpenCart to TWCarts. We bring your products, customers and orders across for you.",
+  title: "Migrate your online shop to TrueWebCart",
+  description: "Migrate from Shopify, Wix, WooCommerce or OpenCart to TrueWebCart. We bring your products, customers and orders across for you.",
 };
 
 export default function MigrateIndex() {
@@ -19,7 +19,7 @@ export default function MigrateIndex() {
       <GlassPage>
         <Hero>
           <span className="gx-pill"><ArrowLeftRight size={14} aria-hidden /> Migration</span>
-          <h1 className="gx-h1">Migrate your online shop to TWCarts.</h1>
+          <h1 className="gx-h1">Migrate your online shop to TrueWebCart.</h1>
           <p className="gx-lead">From Shopify, Wix, WooCommerce, OpenCart and more. We bring your products, customers and orders across, and your shop stays open during the migration.</p>
           <div className="gx-cta justify-center">
             <Link className="gx-btn gx-o" href={QUOTE_HREF}>Get a free migration quote</Link>

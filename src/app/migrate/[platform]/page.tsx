@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const m = migrationBySlug((await params).platform);
   if (!m) return { title: "Migration" };
   return {
-    title: `Migrate from ${m.name} to TWCarts`,
-    description: `Migrate your online shop from ${m.name} to TWCarts: ${m.extra}. We can do it all for you.`,
+    title: `Migrate from ${m.name} to TrueWebCart`,
+    description: `Migrate your online shop from ${m.name} to TrueWebCart: ${m.extra}. We can do it all for you.`,
   };
 }
 
@@ -41,7 +41,7 @@ export default async function MigratePage({ params }: Props) {
       <GlassPage>
         <Hero>
           <span className="gx-pill"><ArrowLeftRight size={14} aria-hidden /> Migration</span>
-          <h1 className="gx-h1">Migrate from {m.name} to TWCarts.</h1>
+          <h1 className="gx-h1">Migrate from {m.name} to TrueWebCart.</h1>
           <p className="gx-lead">Bring your products, customers and orders across. We can do it all for you, and your shop stays open during the migration.</p>
           <div className="gx-cta justify-center">
             <Link className="gx-btn gx-o" href={`${QUOTE_HREF}&from=${m.slug}`}>Get a free migration quote</Link>

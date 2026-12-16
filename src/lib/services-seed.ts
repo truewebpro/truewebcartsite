@@ -28,7 +28,7 @@ export const SERVICES_SEED: Service[] = [
       "Phone, tablet and desktop layouts",
       "Clear pages that lead to enquiries or sales",
       "You approve the design before we build",
-      "Handed over ready to build in TWCarts or custom code",
+      "Handed over ready to build in TrueWebCart or custom code",
     ],
     icon: "PenTool",
   },
@@ -68,11 +68,11 @@ export const SERVICES_SEED: Service[] = [
     slug: "ecommerce-development",
     title: "Ecommerce Development",
     tagline: "Online shops built to sell, with the features you need.",
-    summary: "Online shops on TWCarts or fully custom, with checkout, payments and the integrations behind them.",
+    summary: "Online shops on TrueWebCart or fully custom, with checkout, payments and the integrations behind them.",
     description:
-      "From a first online shop to custom features on top of TWCarts, we build ecommerce that is simple for customers to buy from and simple for your team to run. We set up payments and delivery, and connect your shop to the systems behind it.",
+      "From a first online shop to custom features on top of TrueWebCart, we build ecommerce that is simple for customers to buy from and simple for your team to run. We set up payments and delivery, and connect your shop to the systems behind it.",
     features: [
-      "Online shops on TWCarts or custom-built",
+      "Online shops on TrueWebCart or custom-built",
       "Custom features, apps and checkout changes",
       "Payments, delivery and email set up",
       "Product and customer data migrated across",

@@ -10,7 +10,7 @@ import { FaqPanel, GlassPage, Ico, Sec } from "../site/glass";
 
 export const metadata: Metadata = {
   title: "Contact us",
-  description: "Questions about TWCarts, a website or something custom. Tell us about your project and we will come back with a clear, fixed quote.",
+  description: "Questions about TrueWebCart, a website or something custom. Tell us about your project and we will come back with a clear, fixed quote.",
 };
 
 const FAQ = [
@@ -18,7 +18,7 @@ const FAQ = [
   { q: "How does a project start?", a: "You tell us what you want to achieve. We reply with a few questions, then a clear scope and a fixed quote, with no surprises later." },
   { q: "Can you work with the tools we already use?", a: "Usually, yes. We connect to Shopify, payment providers, delivery, email and accounting tools, and can build around your current systems." },
   { q: "How much does it cost?", a: "Every project is priced on its own, so there is no standard price list. Send us the details and we will come back with a fixed quote." },
-  { q: "I already use TWCarts. Where do I get help?", a: "Use Help inside your admin. If you are stuck, send us a message here and we will pick it up." },
+  { q: "I already use TrueWebCart. Where do I get help?", a: "Use Help inside your admin. If you are stuck, send us a message here and we will pick it up." },
 ];
 
 type Props = { searchParams: Promise<{ service?: string | string[] }> };
@@ -28,7 +28,7 @@ export default async function ContactPage({ searchParams }: Props) {
   const options = [
     { slug: "ecommerce-website", title: "Ecommerce Website" },
     { slug: "business-website", title: "Business Website" },
-    { slug: "migration", title: "Migrating my online shop to TWCarts" },
+    { slug: "migration", title: "Migrating my online shop to TrueWebCart" },
     ...services.map((s) => ({ slug: s.slug, title: s.title })),
     { slug: "something-else", title: "Something else" },
     { slug: "delete-account", title: "Delete my account" },
@@ -44,7 +44,7 @@ export default async function ContactPage({ searchParams }: Props) {
             <div>
               <span className="gx-pill">Contact us</span>
               <h1 className="gx-h1">Tell us about your project.</h1>
-              <p className="gx-lead">Questions about TWCarts, a website, or something custom. Send us a message and we will reply by email.</p>
+              <p className="gx-lead">Questions about TrueWebCart, a website, or something custom. Send us a message and we will reply by email.</p>
               <div className="gx-ways">
                 <div className="gx-way gx-lg">
                   <Ico color="#2A6DF4"><FileText size={20} /></Ico>
