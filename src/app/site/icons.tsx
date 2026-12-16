@@ -5,6 +5,7 @@ import {
   Store, Truck,
 } from "lucide-react";
 import type { MenuIcon } from "./links";
+import { SOCIAL_LINKS } from "./social";
 
 const MAP = {
   cart: ShoppingCart, globe: Globe, layout: LayoutTemplate, grid: LayoutGrid, phone: Smartphone, link: Link2,
@@ -38,25 +39,26 @@ export function IconTile({ icon, index, size = 38 }: { icon: MenuIcon; index: nu
   );
 }
 
-const SOCIAL = [
-  { label: "Facebook", d: "M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V9H7v3h2v9h3v-9h2.5l.5-3h-3V6.8c0-.5.4-.8.8-.8H15V3Z" },
-  { label: "LinkedIn", d: "M4 4h4v16H4zM6 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM10 9h4v2c.6-1.2 2-2.2 4-2.2 3 0 4 2 4 5V20h-4v-5.5c0-1.5-.5-2.5-2-2.5s-2 1.1-2 2.5V20h-4z" },
-  { label: "Instagram", d: "M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Zm5 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm5.5-1.5h.01" },
-  { label: "Email", d: "M3 7l9 6 9-6M3 6h18v12H3z" },
-];
-
-export function SocialIcons() {
+// Our seven real social profiles, each with the network's own icon. Opens in a new tab.
+export function SocialIcons({ size = "md" }: { size?: "md" | "lg" }) {
+  const box = size === "lg" ? "w-11 h-11" : "w-9 h-9";
+  const ic = size === "lg" ? 20 : 17;
   return (
-    <ul className="flex gap-2.5">
-      {SOCIAL.map((s) => (
-        <li key={s.label}>
+    <ul className="flex flex-wrap gap-2">
+      {SOCIAL_LINKS.map((s) => (
+        <li key={s.name}>
           <a
-            href={s.label === "Email" ? "/contact" : "#"}
-            aria-label={s.label}
-            className="inline-flex w-10 h-10 rounded-full items-center justify-center bg-[var(--h-chip)] border border-[var(--h-card-bd)] text-[var(--h-text)] hover:-translate-y-0.5 transition-transform"
+            href={s.href}
+            target="_blank"
+            rel="noopener"
+            aria-label={`TrueWebCart on ${s.name}`}
+            title={s.name}
+            data-mono={s.mono || undefined}
+            style={{ "--soc-c": s.color, "--soc-bg": s.fill } as React.CSSProperties}
+            className={`tw-soc inline-flex ${box} rounded-full items-center justify-center bg-[var(--h-chip)] border border-[var(--h-card-bd)] text-[var(--h-text)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--h-text)]`}
           >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-              <path d={s.d} />
+            <svg width={ic} height={ic} viewBox="0 0 24 24" fill="currentColor" aria-hidden focusable="false">
+              <path d={s.path} />
             </svg>
           </a>
         </li>

@@ -7,6 +7,7 @@ import PageShell from "../PageShell";
 import { getServices } from "@/lib/db";
 import ContactForm from "./ContactForm";
 import { FaqPanel, GlassPage, Ico, Sec } from "../site/glass";
+import { SocialIcons } from "../site/icons";
 
 export const metadata: Metadata = {
   title: "Contact us",
@@ -57,6 +58,11 @@ export default async function ContactPage({ searchParams }: Props) {
                 <div className="gx-way gx-lg">
                   <Ico color="#7A3FD6"><Mail size={20} /></Ico>
                   <div><b>Email us</b><small><a href={`mailto:${COMPANY.email}`} className="underline">{COMPANY.email}</a></small></div>
+                </div>
+                <div className="gx-way gx-lg gx-way-social">
+                  <div><b>Follow TrueWebCart</b><small>News, tips and new features</small>
+                    <div className="mt-2.5"><SocialIcons /></div>
+                  </div>
                 </div>
                 <div className="gx-way gx-lg">
                   <Ico color="#D92A04"><LifeBuoy size={20} /></Ico>
