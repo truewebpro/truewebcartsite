@@ -38,7 +38,7 @@ export default function SiteFooter() {
 
         <div aria-hidden className="h-colour-line h-1 rounded mt-12" />
 
-        <div className="mt-12 grid gap-10 xl:grid-cols-[380px_1fr] xl:gap-16 px-0 xl:px-[50px]">
+        <div className="mt-12 grid gap-10 xl:grid-cols-[300px_1fr] xl:gap-12 px-0 xl:px-[50px]">
           <div>
             <p className="text-[18px] font-extrabold text-[var(--h-text)]">Get tips and news</p>
             <p className="mt-1.5 mb-3.5 text-[15px] text-[var(--h-muted)]">Ideas to grow your online shop, once a month.</p>
@@ -48,14 +48,14 @@ export default function SiteFooter() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 xl:gap-6">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-[repeat(5,auto)] lg:justify-between gap-8 xl:gap-6">
             {FOOTER_COLUMNS.map((c) => (
               <div key={c.title}>
-                <p className="text-[15px] font-extrabold text-[var(--h-text)] mb-4">{c.title}</p>
+                <p className="text-[15px] font-extrabold text-[var(--h-text)] mb-4 lg:whitespace-nowrap">{c.title}</p>
                 <ul className="grid gap-3">
                   {c.links.map((l) => (
                     <li key={l.label}>
-                      <Link href={l.href} className="text-[15px] text-[var(--h-muted)] hover:text-[var(--h-text)] transition-colors">
+                      <Link href={l.href} className="text-[15px] text-[var(--h-muted)] hover:text-[var(--h-text)] transition-colors lg:whitespace-nowrap">
                         {l.label}
                       </Link>
                     </li>
