@@ -17,7 +17,7 @@ const COMING = [
   { t: "Getting found", d: "How to get your shop found on Google: titles, descriptions and Search Console." },
   { t: "Selling more", d: "Product pages that sell, and bringing shoppers back with loyalty points and reviews." },
   { t: "Delivery and payments", d: "Delivery rates, labels and tracking, and which ways to pay to offer." },
-  { t: "Moving to TWCarts", d: "Moving from Shopify and other platforms: what comes across and what to check." },
+  { t: "Migrating to TrueWebCart", d: "Migrating from Shopify and other platforms: what comes across and what to check." },
   { t: "Product news", d: "New features and apps, as they arrive." },
 ];
 

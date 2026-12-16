@@ -39,11 +39,11 @@ export function HowItWorks({ from, tone = "b" }: { from?: string; tone?: "a" | "
     { t: "Tell us your shop", d: `Send us your ${from ? `${from} ` : "shop "}address. We reply with a plan and a fixed price.` },
     { t: "We copy everything", d: "Products, customers and orders come across behind a password page." },
     { t: "You check it", d: "Look through your new online shop and tell us what to change." },
-    { t: "Switch over", d: "We point your domain to TWCarts. Old links keep working." },
+    { t: "Switch over", d: "We point your domain to TrueWebCart. Old links keep working." },
   ];
   return (
     <Sec tone={tone}>
-      <Heading title="How the move works" />
+      <Heading title="How the migration works" />
       <ol className="gx-cards gx-c4 list-none p-0">
         {steps.map((s, i) => (
           <li key={s.t} className="gx-card gx-lg">
@@ -60,7 +60,7 @@ export function HowItWorks({ from, tone = "b" }: { from?: string; tone?: "a" | "
 export function OtherPlatforms({ current }: { current?: string }) {
   return (
     <div className="mt-12">
-      <Heading title={current ? "Moving from somewhere else?" : "Where are you moving from?"} />
+      <Heading title={current ? "Migrating from somewhere else?" : "Where are you migrating from?"} />
       <div className="gx-plat">
         {MIGRATIONS.map((m) => (
           <Link key={m.slug} href={`/migrate/${m.slug}`} className={`gx-lgp ${m.slug === current ? "gx-on" : ""}`} aria-current={m.slug === current ? "page" : undefined}>
