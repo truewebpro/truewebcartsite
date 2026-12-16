@@ -60,7 +60,7 @@ export default function SiteHeader({ showTheme = true }: { showTheme?: boolean }
       <div className="h-bar relative z-20">
         <div className="mx-auto max-w-[1312px] h-[60px] px-4 sm:px-6 lg:px-8 flex items-center gap-3">
           <Link href="/" className="flex items-center gap-2.5 shrink-0 xl:flex-1" onClick={() => { setSheet(false); setOpen(null); }}>
-            <Image src="/logo.png" alt="" width={56} height={46} className="h-[26px] w-auto dark-tile" priority />
+            <Image src="/logo.png" alt="" width={256} height={256} className="h-[30px] w-auto" priority />
             <span className="font-extrabold text-[18px] text-[var(--h-text)]">TWCarts</span>
           </Link>
 
