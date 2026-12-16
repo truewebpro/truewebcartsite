@@ -53,7 +53,9 @@ export function SocialIcons({ size = "md" }: { size?: "md" | "lg" }) {
             rel="noopener"
             aria-label={`TrueWebCart on ${s.name}`}
             title={s.name}
-            className={`inline-flex ${box} rounded-full items-center justify-center bg-[var(--h-chip)] border border-[var(--h-card-bd)] text-[var(--h-text)] hover:-translate-y-0.5 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--h-text)] transition-transform`}
+            data-mono={s.mono || undefined}
+            style={{ "--soc-c": s.color, "--soc-bg": s.fill } as React.CSSProperties}
+            className={`tw-soc inline-flex ${box} rounded-full items-center justify-center bg-[var(--h-chip)] border border-[var(--h-card-bd)] text-[var(--h-text)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--h-text)]`}
           >
             <svg width={ic} height={ic} viewBox="0 0 24 24" fill="currentColor" aria-hidden focusable="false">
               <path d={s.path} />
