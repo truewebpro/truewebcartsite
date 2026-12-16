@@ -639,8 +639,8 @@
 /* TrueWebCart logo: navy "TrueWeb", red "Cart" (white and coral in dark mode), and a soft shine that passes across
    the icon and the name once when the page opens and again on hover. Still for people who turn motion off. */
 .tw-name {
-  font-weight: 500;
-  font-size: 17px;
+  font-weight: 600;
+  font-size: 19px;
   letter-spacing: -0.3px;
   line-height: 1;
   color: #081f45;
