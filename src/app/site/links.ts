@@ -127,7 +127,7 @@ export const NAV: NavEntry[] = [
         items: [
           { label: "Contact us", line: "Send us a message", href: "/contact", icon: "mail" },
           { label: "FAQs", line: "Answers to common questions", href: "/faqs", icon: "help" },
-          { label: "Email support", line: "support@twcarts.com", href: "mailto:support@twcarts.com", icon: "chat" },
+          { label: "Email support", line: "support@truewebcart.com", href: "mailto:support@truewebcart.com", icon: "chat" },
           { label: "Hire an expert", line: "Find a partner to build your shop", href: "/partners/directory", icon: "search" },
           { label: "Become a partner", line: "Earn by recommending TWCarts", href: "/partners", icon: "building" },
         ],
@@ -175,7 +175,7 @@ export const FOOTER_COLUMNS: { title: string; links: { label: string; href: stri
     links: [
       { label: "FAQs", href: "/faqs" },
       { label: "Contact us", href: "/contact" },
-      { label: "Email support", href: "mailto:support@twcarts.com" },
+      { label: "Email support", href: "mailto:support@truewebcart.com" },
     ],
   },
   {
