@@ -635,3 +635,83 @@
 
 /* Customer chat bubbles: navy disappears on dark panels, so use blue there. */
 [data-theme="dark"] span[style*="16px 16px 4px 16px"][style*="#081F45" i] { background: #2A6DF4 !important; }
+
+/* TrueWebCart logo: navy "TrueWeb", red "Cart" (white and coral in dark mode), and a soft shine that passes across
+   the icon and the name once when the page opens and again on hover. Still for people who turn motion off. */
+.tw-name {
+  font-weight: 500;
+  font-size: 17px;
+  letter-spacing: -0.3px;
+  line-height: 1;
+  color: #081f45;
+  padding: 4px 2px;
+  margin: -4px -2px;
+}
+.tw-cart {
+  color: #e11d1d;
+}
+[data-theme="dark"] .tw-name {
+  color: #ffffff;
+}
+[data-theme="dark"] .tw-cart {
+  color: #ff5a4a;
+}
+.tw-shine {
+  position: relative;
+  overflow: hidden;
+}
+.tw-shine-ic {
+  border-radius: 7px;
+  flex: none;
+}
+.tw-shine::after {
+  content: "";
+  position: absolute;
+  top: -20%;
+  bottom: -20%;
+  left: -60%;
+  width: 40%;
+  transform: skewX(-20deg);
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.85), transparent);
+  pointer-events: none;
+  opacity: 0;
+  animation: tw-sweep 1.1s ease-out 0.4s;
+}
+.tw-name::after {
+  animation-duration: 1.3s;
+  animation-delay: 0.65s;
+}
+.tw-brand:hover .tw-shine::after,
+.tw-brand:focus-visible .tw-shine::after {
+  animation-name: tw-sweep-again;
+  animation-delay: 0s;
+}
+.tw-brand:hover .tw-name::after,
+.tw-brand:focus-visible .tw-name::after {
+  animation-delay: 0.2s;
+}
+@keyframes tw-sweep {
+  0% {
+    left: -60%;
+    opacity: 1;
+  }
+  100% {
+    left: 130%;
+    opacity: 1;
+  }
+}
+@keyframes tw-sweep-again {
+  0% {
+    left: -60%;
+    opacity: 1;
+  }
+  100% {
+    left: 130%;
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tw-shine::after {
+    animation: none !important;
+  }
+}
