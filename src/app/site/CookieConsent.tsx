@@ -50,8 +50,8 @@ export default function CookieConsent() {
           <h2 id="gx-ck-title">{settings ? "Cookie settings" : "Can we remember who sent you?"}</h2>
           <p id="gx-ck-text">
             {settings
-              ? "The only optional cookie remembers which TWCarts partner sent you, for 90 days. We use no ad or tracking cookies."
-              : "A TWCarts partner sent you here. With your OK we keep a cookie for 90 days, so they get credit if you sign up. We use no ad or tracking cookies."}{" "}
+              ? "The only optional cookie remembers which TrueWebCart partner sent you, for 90 days. We use no ad or tracking cookies."
+              : "A TrueWebCart partner sent you here. With your OK we keep a cookie for 90 days, so they get credit if you sign up. We use no ad or tracking cookies."}{" "}
             <Link href="/cookies" onClick={() => setMode(null)}>Cookie policy</Link>
           </p>
         </div>

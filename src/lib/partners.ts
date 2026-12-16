@@ -1,4 +1,4 @@
-// src/lib/partners.ts: the partner directory, read from the TWCarts platform (public-api/partners/directory), server only.
+// src/lib/partners.ts: the partner directory, read from the TrueWebCart platform (public-api/partners/directory), server only.
 import { PLATFORM_URL } from "./platform";
 
 export interface DirPartner {

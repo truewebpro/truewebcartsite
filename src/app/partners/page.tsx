@@ -1,5 +1,5 @@
 // src/app/partners/page.tsx
-// "Become a partner": the TWCarts Partner Program (claude/partner-program-plan.md, mockup approved 28/11/2026).
+// "Become a partner": the TrueWebCart Partner Program (claude/partner-program-plan.md, mockup approved 28/11/2026).
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Handshake, Percent, Users, Store, Send, BadgeCheck, Banknote } from "lucide-react";
@@ -9,9 +9,9 @@ import ApplyForm from "./ApplyForm";
 import EarnCalc from "./EarnCalc";
 
 export const metadata: Metadata = {
-  title: "Partner Program: earn with TWCarts",
+  title: "Partner Program: earn with TrueWebCart",
   description:
-    "For developers, freelancers and agencies. Recommend TWCarts, build online shops and websites for your clients, and earn 10% to 20% of what each store pays, every month it stays.",
+    "For developers, freelancers and agencies. Recommend TrueWebCart, build online shops and websites for your clients, and earn 10% to 20% of what each store pays, every month it stays.",
 };
 
 const PARTNERS_LOGIN = "https://partners.truewebcart.com/login";
@@ -19,7 +19,7 @@ const PARTNERS_LOGIN = "https://partners.truewebcart.com/login";
 const WHY = [
   { icon: <Percent size={24} />, title: "Earn every month", text: "10% of every plan and app payment from the stores you bring, rising to 20% as you grow. Paid for as long as the store stays." },
   { icon: <Users size={24} />, title: "Send us leads", text: "Know a business that needs a shop but don't want to build it? Send them to us. You earn when their store goes live." },
-  { icon: <Store size={24} />, title: "Build for your clients", text: "Build online shops and business websites on TWCarts. Your clients pay us for the plan, and you earn on every payment." },
+  { icon: <Store size={24} />, title: "Build for your clients", text: "Build online shops and business websites on TrueWebCart. Your clients pay us for the plan, and you earn on every payment." },
 ];
 
 const STEPS = [
@@ -34,12 +34,12 @@ const LEVELS = [
   { name: "Gold", for: "15 or more live stores", rate: "20%", lines: ["Everything in Silver", "20% on every payment from all your stores", "Featured first in the directory", "Priority leads"], best: true },
 ];
 const TERMS = [
-  { q: "What do I earn?", a: "A share of what each store you bring pays TWCarts for its plan and apps, without VAT: 10% at Bronze, 15% at Silver (5 or more live stores) and 20% at Gold (15 or more). Stores from leads you send earn 10%. You don't earn on the store's own sales." },
-  { q: "For how long?", a: "Every month the store stays on TWCarts and stays linked to you. Your level goes up by itself as more of your stores go live." },
+  { q: "What do I earn?", a: "A share of what each store you bring pays TrueWebCart for its plan and apps, without VAT: 10% at Bronze, 15% at Silver (5 or more live stores) and 20% at Gold (15 or more). Stores from leads you send earn 10%. You don't earn on the store's own sales." },
+  { q: "For how long?", a: "Every month the store stays on TrueWebCart and stays linked to you. Your level goes up by itself as more of your stores go live." },
   { q: "How is a store linked to me?", a: "When the client signs up with your link (remembered for 90 days) or your partner code, or from a lead you sent. The first partner wins, and the link is fixed once the store makes its first payment." },
   { q: "When am I paid?", a: "Each payment waits 30 days, in case of a refund. Then it's paid on the 1st of the next month by Stripe to your bank or to your PayPal. Under £25 rolls over to the next month. We pay the fees." },
   { q: "What about refunds?", a: "If a store's payment is refunded or charged back, your share of it is taken back, from your next payout if it was already paid." },
-  { q: "What can't I do?", a: "Refer your own business, use misleading ads or spam, or bid on TWCarts brand names in ads. We may close partner accounts that break these rules. Payouts follow the full partner terms, which you agree to when you apply." },
+  { q: "What can't I do?", a: "Refer your own business, use misleading ads or spam, or bid on TrueWebCart brand names in ads. We may close partner accounts that break these rules. Payouts follow the full partner terms, which you agree to when you apply." },
 ];
 
 function HeroPicture() {
@@ -74,8 +74,8 @@ export default function PartnersPage() {
       <GlassPage>
         <Hero panel visual={<HeroPicture />}>
           <span className="gx-pill"><Handshake size={14} strokeWidth={2.4} aria-hidden /> Partner Program</span>
-          <h1 className="gx-h1">Build on TWCarts. Earn every month.</h1>
-          <p className="gx-lead">For developers, freelancers and agencies. Recommend TWCarts, send us leads or build for your clients, and earn 10% to 20% of what each store pays, for as long as it stays.</p>
+          <h1 className="gx-h1">Build on TrueWebCart. Earn every month.</h1>
+          <p className="gx-lead">For developers, freelancers and agencies. Recommend TrueWebCart, send us leads or build for your clients, and earn 10% to 20% of what each store pays, for as long as it stays.</p>
           <div className="gx-cta">
             <Link className="gx-btn gx-o" href="#apply">Apply to join</Link>
             <a className="gx-btn gx-g" href={PARTNERS_LOGIN}>Partner sign in</a>
@@ -88,7 +88,7 @@ export default function PartnersPage() {
         </Hero>
 
         <Sec tone="a">
-          <Heading title="Why partners choose TWCarts" />
+          <Heading title="Why partners choose TrueWebCart" />
           <div className="gx-cards gx-c3">
             {WHY.map((w, i) => (
               <div key={w.title} className="gx-card gx-lg">
@@ -179,7 +179,7 @@ export default function PartnersPage() {
         </Sec>
 
         <Band
-          title="Ready to earn with TWCarts?"
+          title="Ready to earn with TrueWebCart?"
           accent="Free to join."
           text="Apply in two minutes. Already a partner? Sign in to your dashboard."
           primary={{ href: "#apply", label: "Apply to join" }}

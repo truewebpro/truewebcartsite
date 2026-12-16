@@ -1,5 +1,5 @@
 "use server";
-// Hire a partner: "Get matched" and Contact on a partner's page go to the TWCarts platform, server to server.
+// Hire a partner: "Get matched" and Contact on a partner's page go to the TrueWebCart platform, server to server.
 
 import { headers } from "next/headers";
 import { PLATFORM_URL } from "@/lib/platform";

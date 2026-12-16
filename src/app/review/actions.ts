@@ -1,5 +1,5 @@
 "use server";
-// A client's review of a TWCarts partner (truewebcart.com/review/{token}), sent to the platform server to server.
+// A client's review of a TrueWebCart partner (truewebcart.com/review/{token}), sent to the platform server to server.
 
 import { PLATFORM_URL } from "@/lib/platform";
 
@@ -28,7 +28,7 @@ export async function submitReview(_prev: ReviewState, formData: FormData): Prom
       cache: "no-store",
     });
     if (res.ok) return remove ? { status: "removed", message: "Your review has been removed." } : { status: "success", message: "Thank you! Your review is live." };
-    if (res.status === 404) return { status: "error", message: "This review link has been replaced or has ended. Use the newest email from TWCarts." };
+    if (res.status === 404) return { status: "error", message: "This review link has been replaced or has ended. Use the newest email from TrueWebCart." };
   } catch {
     // fall through
   }

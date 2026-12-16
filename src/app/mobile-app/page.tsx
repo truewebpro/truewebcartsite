@@ -1,5 +1,5 @@
 // src/app/mobile-app/page.tsx
-// Mobile app page: the TWCarts admin app for iPhone and Android.
+// Mobile app page: the TrueWebCart admin app for iPhone and Android.
 import type { Metadata } from "next";
 import { Bell, ScanLine, Printer, MessageSquare, ShieldCheck, Package, Smartphone } from "lucide-react";
 import PageShell from "../PageShell";
