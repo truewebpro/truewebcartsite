@@ -20,8 +20,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!p) return { title: "Partner not found", robots: { index: false } };
   const where = [p.city, p.country].filter(Boolean).join(", ");
   return {
-    title: `${p.company}: TWCarts partner in ${where}`,
-    description: (p.about ?? `${p.company} builds online shops and websites on TWCarts.`).slice(0, 155),
+    title: `${p.company}: TrueWebCart partner in ${where}`,
+    description: (p.about ?? `${p.company} builds online shops and websites on TrueWebCart.`).slice(0, 155),
     alternates: { canonical: `/partners/${p.slug}` },
   };
 }
@@ -58,13 +58,13 @@ export default async function PartnerPage({ params }: Props) {
               </div>
               <div className="gx-panel gx-lg gx-profblock">
                 <h2>About</h2>
-                <p>{p.about || `${p.company} builds online shops and business websites on TWCarts.`}</p>
+                <p>{p.about || `${p.company} builds online shops and business websites on TrueWebCart.`}</p>
                 <div className="gx-dirchips">{p.services.map((s) => <span key={s}>{s}</span>)}</div>
                 {p.website && <p className="mt-3"><a className="underline" href={p.website} target="_blank" rel="noopener nofollow">{p.website.replace(/^https?:\/\//, "")}</a></p>}
               </div>
               {p.work.length > 0 && (
                 <div className="gx-panel gx-lg gx-profblock">
-                  <h2>Shops they built or brought to TWCarts</h2>
+                  <h2>Shops they built or brought to TrueWebCart</h2>
                   <div className="gx-profwork">
                     {p.work.map((w) => (
                       <div key={w.name}>
@@ -100,7 +100,7 @@ export default async function PartnerPage({ params }: Props) {
               </div>
               <dl className="gx-panel gx-lg gx-dirfacts gx-proffacts">
                 <div><dt>Live stores</dt><dd>{p.live}</dd></div>
-                {p.since && <div><dt>On TWCarts since</dt><dd>{p.since}</dd></div>}
+                {p.since && <div><dt>On TrueWebCart since</dt><dd>{p.since}</dd></div>}
                 <div><dt>From</dt><dd>{p.from !== null ? pounds(p.from) : "Ask"}</dd></div>
               </dl>
             </div>

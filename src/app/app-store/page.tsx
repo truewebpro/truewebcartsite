@@ -11,7 +11,7 @@ import { Band, GlassPage, Hero, Sec } from "../site/glass";
 
 export const metadata: Metadata = {
   title: "App Store",
-  description: "Apps built into TWCarts: reviews, loyalty, subscriptions, trade accounts, AI and more. Switch on what you need.",
+  description: "Apps built into TrueWebCart: reviews, loyalty, subscriptions, trade accounts, AI and more. Switch on what you need.",
 };
 
 /** "Included from Basic", "Add-on £9/month" or "In plans only", worked out from the catalog. */
@@ -49,7 +49,7 @@ export default async function AppStorePage() {
         <Hero>
           <span className="gx-pill"><LayoutGrid size={14} aria-hidden /> App Store</span>
           <h1 className="gx-h1">Apps built in. Switch on what you need.</h1>
-          <p className="gx-lead">Every app is made for TWCarts, so there is nothing to install and no extra logins. Many have a free trial.</p>
+          <p className="gx-lead">Every app is made for TrueWebCart, so there is nothing to install and no extra logins. Many have a free trial.</p>
           <div className="gx-cta justify-center">
             <Link className="gx-btn gx-o" href={SIGNUP_URL}>Start 3 days free</Link>
             <Link className="gx-btn gx-g" href="/pricing">Compare plans</Link>

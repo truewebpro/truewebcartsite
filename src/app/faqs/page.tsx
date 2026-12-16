@@ -9,7 +9,7 @@ import { Band, FaqPanel, GlassPage, Hero, Sec } from "../site/glass";
 
 export const metadata: Metadata = {
   title: "FAQs",
-  description: "Answers to common questions about TWCarts: the free trial, plans, selling, domains and moving your online shop.",
+  description: "Answers to common questions about TrueWebCart: the free trial, plans, selling, domains and moving your online shop.",
 };
 
 export default function FaqsPage() {

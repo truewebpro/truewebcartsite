@@ -98,7 +98,7 @@ export default function HireForm({ partner }: { partner?: { slug: string; compan
       </div>
       <label className="gx-consent mt-4">
         <input type="checkbox" name="consent" aria-invalid={!!e.consent} aria-describedby={e.consent ? `${id}-consent-e` : undefined} />
-        <span>{partner ? `Share my details with ${partner.company} so they can contact me.` : "Share my details with the partners TWCarts picks for me, so they can contact me."}</span>
+        <span>{partner ? `Share my details with ${partner.company} so they can contact me.` : "Share my details with the partners TrueWebCart picks for me, so they can contact me."}</span>
       </label>
       <Err id={`${id}-consent-e`} text={e.consent} />
       <button type="submit" disabled={pending} className="gx-btn gx-o w-full mt-5 cursor-pointer disabled:opacity-70">

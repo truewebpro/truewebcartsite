@@ -16,8 +16,8 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.SITE_URL ?? "https://www.truewebcart.com"),
   title: {
-    default: "TWCarts: open your online shop today, 3 days free",
-    template: "%s | TWCarts",
+    default: "TrueWebCart: open your online shop today, 3 days free",
+    template: "%s | TrueWebCart",
   },
   description:
     "Online shops and websites for businesses anywhere, with payments, delivery labels and an AI assistant built in. 3 days free, no credit card required.",

@@ -1,4 +1,4 @@
-// src/app/partners/directory/page.tsx: find a TWCarts partner (Partner Program step 4, mockup approved 01/12/2026).
+// src/app/partners/directory/page.tsx: find a TrueWebCart partner (Partner Program step 4, mockup approved 01/12/2026).
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Users } from "lucide-react";
@@ -10,8 +10,8 @@ import DirectoryList from "../DirectoryList";
 export const revalidate = 300;
 
 export const metadata: Metadata = {
-  title: "Find a TWCarts partner to build your shop",
-  description: "Designers, developers and agencies who build online shops and business websites on TWCarts every day. Pick one, or tell us what you need and we'll match you, free.",
+  title: "Find a TrueWebCart partner to build your shop",
+  description: "Designers, developers and agencies who build online shops and business websites on TrueWebCart every day. Pick one, or tell us what you need and we'll match you, free.",
   alternates: { canonical: "/partners/directory" },
 };
 
@@ -24,8 +24,8 @@ export default async function DirectoryPage() {
           <div className="gx-panel gx-lg gx-dirhero">
             <div>
               <span className="gx-pill"><Users size={14} strokeWidth={2.4} aria-hidden /> Partner directory</span>
-              <h1 className="gx-h1">Find a TWCarts expert to build your shop</h1>
-              <p className="gx-lead">Designers, developers and agencies who build on TWCarts every day. Pick one yourself, or tell us what you need and we&apos;ll match you.</p>
+              <h1 className="gx-h1">Find a TrueWebCart expert to build your shop</h1>
+              <p className="gx-lead">Designers, developers and agencies who build on TrueWebCart every day. Pick one yourself, or tell us what you need and we&apos;ll match you.</p>
             </div>
             <div className="gx-dirmatch">
               <b>Not sure who to pick?</b>

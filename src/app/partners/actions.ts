@@ -1,5 +1,5 @@
 "use server";
-// Partner applications from /partners go to the TWCarts platform (super admin › Partners), server to server.
+// Partner applications from /partners go to the TrueWebCart platform (super admin › Partners), server to server.
 
 import { headers } from "next/headers";
 import { PLATFORM_URL } from "@/lib/platform";
