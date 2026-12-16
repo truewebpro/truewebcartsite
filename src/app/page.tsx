@@ -8,7 +8,7 @@ import Plans from "./home/Plans";
 import ViewPricing from "./home/ViewPricing";
 import Describe from "./home/Describe";
 import { Domains, Faqs, SignupBand } from "./home/Closing";
-import { TemplatesMobile, IntegrationsMobile, FoundationsMobile, AnalyticsMobile, MobileAppMobile } from "./home/MobilePieces";
+import { TemplatesMobile, IntegrationsMobile, FoundationsMobile, AnalyticsMobile } from "./home/MobilePieces";
 import { HeroDark, HeroLight } from "./home/desktop/Hero";
 import { BuilderDark, BuilderLight } from "./home/desktop/Builder";
 import { DescribeDark, DescribeLight } from "./home/desktop/Describe";
@@ -16,7 +16,6 @@ import { TemplatesDark, TemplatesLight } from "./home/desktop/Templates";
 import { IntegrationsDark, IntegrationsLight } from "./home/desktop/Integrations";
 import { FoundationsDark, FoundationsLight } from "./home/desktop/Foundations";
 import { AnalyticsDark, AnalyticsLight } from "./home/desktop/Analytics";
-import { MobileAppDark, MobileAppLight } from "./home/desktop/MobileApp";
 import { DomainsDark, DomainsLight } from "./home/desktop/Domains";
 import { BandDark, BandLight } from "./home/desktop/Band";
 
@@ -48,7 +47,8 @@ export default async function Home() {
         mobile={<FoundationsMobile />}
       />
       <Stage name="Analytics" light={<AnalyticsLight />} dark={<AnalyticsDark />} mobile={<AnalyticsMobile />} />
-      <Stage name="MobileApp" id="mobile-app" light={<MobileAppLight />} dark={<MobileAppDark />} mobile={<MobileAppMobile />} />
+      {/* "Your online shop, in your pocket" is hidden for now; put this line back to show it again:
+      <Stage name="MobileApp" id="mobile-app" light={<MobileAppLight />} dark={<MobileAppDark />} mobile={<MobileAppMobile />} /> */}
       <Stage name="Domains" id="domains" light={<DomainsLight />} dark={<DomainsDark />} mobile={<Domains />} />
       <Faqs />
       <Stage name="Band" light={<BandLight />} dark={<BandDark />} mobile={<SignupBand />} />
