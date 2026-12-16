@@ -20,7 +20,7 @@ export const COMPANY = {
   number: "15007417",
   office: "6 Park Lane, Whitefield, United Kingdom, M45 7PB",
   ico: "ZC319950",
-  email: "support@twcarts.com",
+  email: "support@truewebcart.com",
 };
 
 const UPDATED = "4 Dec 2026";
@@ -360,7 +360,7 @@ export const DELETE_ACCOUNT: LegalDoc = {
     { h: "How to delete your account", blocks: [
       { ol: [
         "**Shop owners:** cancel your plan first in Settings › Plan, so you aren't charged again.",
-        "**Ask us to delete it:** send a request through our [contact form](/contact?service=delete-account), or email [support@twcarts.com](mailto:support@twcarts.com), from the email address on your account. Or sign in and ask from Help and support in your admin.",
+        "**Ask us to delete it:** send a request through our [contact form](/contact?service=delete-account), or email [support@truewebcart.com](mailto:support@truewebcart.com), from the email address on your account. Or sign in and ask from Help and support in your admin.",
         "We email you to confirm it's really you before we delete anything.",
       ] },
     ] },
