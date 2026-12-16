@@ -59,9 +59,9 @@ export default function SiteHeader({ showTheme = true }: { showTheme?: boolean }
     >
       <div className="h-bar relative z-20">
         <div className="mx-auto max-w-[1312px] h-[60px] px-4 sm:px-6 lg:px-8 flex items-center gap-3">
-          <Link href="/" className="flex items-center gap-2.5 shrink-0 xl:flex-1" onClick={() => { setSheet(false); setOpen(null); }}>
-            <Image src="/logo.png" alt="" width={256} height={256} className="h-[30px] w-auto" priority />
-            <span className="font-extrabold text-[18px] text-[var(--h-text)]">TWCarts</span>
+          <Link href="/" className="tw-brand flex items-center gap-2.5 shrink-0 xl:flex-1" onClick={() => { setSheet(false); setOpen(null); }}>
+            <span className="tw-shine tw-shine-ic"><Image src="/logo.png" alt="" width={256} height={256} className="h-[26px] w-[26px] block" priority /></span>
+            <span className="tw-shine tw-name">TrueWeb<span className="tw-cart">Cart</span></span>
           </Link>
 
           <nav aria-label="Main" className="hidden lg:flex items-center gap-0.5 xl:gap-1 mx-auto xl:mx-0">
