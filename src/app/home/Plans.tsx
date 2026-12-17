@@ -68,7 +68,7 @@ export default function Plans({ catalog }: { catalog: Catalog }) {
   if (web.length) {
     kinds.push({
       key: "website",
-      label: "Business Website",
+      label: "Business Websites",
       includes: ["Custom domain", "Secure hosting", "Forms and booking requests", "AI assistant", "24/7 support team"],
       free: {
         key: "free-website", name: "Free", tag: "Try it before you pay", price: "£0", unit: "for 3 days", button: "Start free", href: SIGNUP_URL,
@@ -79,7 +79,7 @@ export default function Plans({ catalog }: { catalog: Catalog }) {
   }
   kinds.push({
     key: "shop",
-    label: "Ecommerce Website",
+    label: "Ecommerce Websites",
     includes: ["Custom domain", "Secure hosting", "Payments built in", "AI shop assistant", "24/7 support team"],
     free: {
       key: "free-shop", name: "Free", tag: "Try it before you pay", price: "£0", unit: "for 3 days", button: "Start free", href: SIGNUP_URL,

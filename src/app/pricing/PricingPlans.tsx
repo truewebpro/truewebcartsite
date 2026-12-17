@@ -63,8 +63,8 @@ export default function PricingPlans({ catalog, initialKind }: { catalog: Catalo
               value={kind}
               onChange={setKind}
               options={[
-                { value: "website", label: "Business Website" },
-                { value: "shop", label: "Ecommerce Website" },
+                { value: "website", label: "Business Websites" },
+                { value: "shop", label: "Ecommerce Websites" },
               ]}
             />
           )}
