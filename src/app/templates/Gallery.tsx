@@ -5,6 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { SIGNUP_URL } from "../site/links";
 import { TEMPLATES, type Tpl } from "./data";
+import SlideToggle from "../site/SlideToggle";
 
 const LOOKS = [
   { key: "clean", name: "Clean", desc: "Light and simple: a photo banner, delivery promises and best sellers in a grid." },
@@ -31,9 +32,8 @@ export default function Gallery() {
 
   return (
     <>
-      <div className="tg-seg" role="group" aria-label="Template type">
-        <button type="button" aria-pressed={type === "web"} onClick={() => setType("web")}>Business websites</button>
-        <button type="button" aria-pressed={type === "shop"} onClick={() => setType("shop")}>Online shops</button>
+      <div className="flex justify-center">
+        <SlideToggle label="Template type" tone="red" value={type} onChange={setType} options={[{ value: "web", label: "Business Websites" }, { value: "shop", label: "Ecommerce Websites" }]} />
       </div>
 
       {type === "web" ? (
